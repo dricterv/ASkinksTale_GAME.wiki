@@ -26,6 +26,9 @@ All NPC animals included must be Dryandra insectivores showing signs of corrupti
 All weapons and other props must be designed from repurposed human rubbish (ie bottle cap sheilds, matchbox backpacks, spork spears), or made 
 from plants the character could hypothetically have access to (ie gumnut hat, rope made from snakevine plant).Or they can be a mix of both. The human objects seen in game must be large in comparison to all characters as the game will be scaled from the skink's point of view (who is only skink sized (41P high).Comparatively, the bottle cap he uses as a sheild is still human sized, measuring 2/3 of the skink.
 
+**Image references:**
+> 
+
 ***
 ### Environmental Design
 Environments must be clearly Western Australian, including only flora native to Dryandra. Plants drawn into the scene may be a fantastical hybrid of pre-existing Dryandra plants and have unrealistic colours to play into the fantasy. We must see evidence of past human activity incorporated into the environments ie old rubbish half buried, a tree growing out of an old tire ect. Where possible keep these human rubbish artifacts recognisably Australian.
@@ -37,6 +40,10 @@ The surface will be very warm toned, containing a sapling in the middle of the '
 Upon entry the dungeon will still contain some warmth (less green goop) as we have just entered by a defiantly healthy sapling, but further into the dungeon as we near the termite queen boss the green pesticides will and termite architecture will intensify, becoming harder to avoid. The Dungeon will change as the skink pushes forward, shifting from within a tangle of roots, to a busted up agricultural pipe filled with termite inspired architecture (see below for inspo here)
 ![termite architecture](https://images.app.goo.gl/XyT75HsgZeDk)
 ![termite eaten wood](https://images.app.goo.gl/ccYHDZAV7npcHwoh6)
+
+> **Image Refrences:**
+* [onedrive folder of wheatbelt refrences curated by Megan](https://murdochuniversity-my.sharepoint.com/:f:/r/personal/34776927_student_murdoch_edu_au/Documents/wheatbelt%20reference%20images/Wheatbelt?csf=1&web=1&e=TF6BCm)
+* 
 
 > **Environmental Resources:**
 * [image database of WA native plants for inspo/refs](https://florabase.dbca.wa.gov.au/)
