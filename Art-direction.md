@@ -2,23 +2,33 @@
 
 ## information, guidelines, and resources for A Skinks Tale 2D pixel art
 
-### Colours
 ***
+### Overall Art Direction/pillars
+Must look like Zelda minishcap game (2d pixel art in top down perspective that reflects the RPG action fantasy).
+> **resources**
+* [Reference for pixel art style](https://www.youtube.com/watch?v=KEVJXqV7XMc)
+
+***
+### Colours
 All colours must reflect the overall fairytale aesthetic and be brighter (more exaggerated) than reality. Strong contrast between characters and the background are a must, keeping the backgrounds warmer toned and the characters brighter and with at least one strongly contrasting (and vibrant) accent colour incorporated into character designs.
 
-There will be no blackoutlining,using only darker colours already used in the character/environmental sprite's design.
+There will be no black lineart, using only darker colours already used in the character/environmental sprite's design.
 
-### Pixel Per Units
 ***
+### pixel art sizing guide
 
+***
 
 ### Character Design 
-***
-All animals included must be Dryandra insectivores showing signs of corruption represented through bright green incorporated prominently into the designs (as they have eaten the pesticide riddled termites). There may be other corrupted natives as a stretch goal effected by other clear forms of human activity (not sure how we'd represent this tbd).
+All NPC animals included must be Dryandra insectivores showing signs of corruption represented through bright green incorporated prominently in their designs (as they have eaten the pesticide riddled termites). There may be other corrupted natives as a stretch goal effected by other clear forms of human activity (not sure how we'd represent this tbd).
 
-### Environmental Design
+**Weapon Design:**
+All weapons and other props must be designed from repurposed human rubbish (ie bottle cap sheilds, matchbox backpacks, spork spears), or made 
+from plants the character could hypothetically have access to (ie gumnut hat, rope made from snakevine plant).Or they can be a mix of both. The human objects seen in game must be large in comparison to all characters as the game will be scaled from the skink's point of view (who is only skink sized (41P high).Comparatively, the bottle cap he uses as a sheild is still human sized, measuring 2/3 of the skink.
+
 ***
-Environments must be clearly Western Australian, including only flora native to Dryandra. Plants drawn into the scene may be a fantastical hybrid of pre-existing Dryandra plants and have unrealistic colours to play into the fantasy.
+### Environmental Design
+Environments must be clearly Western Australian, including only flora native to Dryandra. Plants drawn into the scene may be a fantastical hybrid of pre-existing Dryandra plants and have unrealistic colours to play into the fantasy. We must see evidence of past human activity incorporated into the environments ie old rubbish half buried, a tree growing out of an old tire ect. Where possible keep these human rubbish artifacts recognisably Australian.
 
 **Above world:**
 The surface will be very warm toned, containing a sapling in the middle of the 'wheatfield'. One end will have the beginnings of a Dryandra forrest (though not explorable it's still there to see). It sends out small flowers and seedlings trying and failing to overpower the otherwise dusty and wheat crop the bots try to spray (the flowers will transition from nonexsistant to wilting and dying to thriving the further away from the wheat feild. Will be nice to have juxtaposition between the neat, narrow wheat rows and erratic but wild native growth.
@@ -28,20 +38,24 @@ Upon entry the dungeon will still contain some warmth (less green goop) as we ha
 ![termite architecture](https://images.app.goo.gl/XyT75HsgZeDk)
 ![termite eaten wood](https://images.app.goo.gl/ccYHDZAV7npcHwoh6)
 
-> **Environmental resources:**
+> **Environmental Resources:**
 * [image database of WA native plants for inspo/refs](https://florabase.dbca.wa.gov.au/)
+* [Pixel Art Class - Grassy Platform Tileset Tutorial](https://www.youtube.com/watch?v=jQZ12jmwx7w)
+
+***
 
 ### Perspective Guide
-***
 Must be top down isometric perspective.
-
 > **Perspective resources**
 * [breakdown/analysis of top down perspective in pixel art](https://www.youtube.com/watch?v=2JCG4fCmeHk)
 * [how to draw in top down perspective](https://www.youtube.com/watch?v=2JCG4fCmeHk)
 
-### animation guide
 ***
+
+### Animation Guide
 Should be at least 3 frames per action, (6 as a stretch goal, especially for the boss termite queen's attacks could be sick)
 
-### further resources
+***
+
+### Further Resources
 ***
