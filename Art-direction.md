@@ -43,7 +43,7 @@ Upon entry the dungeon will still contain some warmth (less green goop) as we ha
 ![termite architecture](https://images.app.goo.gl/XyT75HsgZeDk)
 ![termite eaten wood](https://images.app.goo.gl/ccYHDZAV7npcHwoh6)
 
-> ** Environmental Image References**
+> **Environmental Image References**
 * [onedrive folder of wheatbelt references curated by Megan](https://murdochuniversity-my.sharepoint.com/:f:/r/personal/34776927_student_murdoch_edu_au/Documents/wheatbelt%20reference%20images/Wheatbelt?csf=1&web=1&e=TF6BCm)
 * 
 
@@ -54,10 +54,11 @@ Upon entry the dungeon will still contain some warmth (less green goop) as we ha
 ***
 
 ### Perspective Guide
-Must be top down isometric perspective.
+Must be top down 3/4 top down perspective (a type of _axonometric_ projection not isometric!). It's in between a side view and top down view, the exact perspective used in the minishcap Zelda game.
 > **Perspective resources:**
+* [How to draw in 3/4 axonometric! (step by step tutorial and breakdown)](https://www.slynyrd.com/blog/2018/3/14/pixelblog-3-graphical-projections-1)
 * [breakdown/analysis of top down perspective in pixel art](https://www.youtube.com/watch?v=2JCG4fCmeHk)
-* [how to draw in top down perspective](https://www.youtube.com/watch?v=2JCG4fCmeHk)
+* [how to draw characters from a top down perspective](https://www.youtube.com/watch?v=45gueF62t1Q)
 
 ***
 
