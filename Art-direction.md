@@ -67,7 +67,7 @@ Should be at least 3 frames per action, (6 as a stretch goal, especially for the
 each action requires a spritesheet including 3 frames of the same action from the front, back and left and right side.
 > **animation resources**
 * [animating in aesprite](https://www.youtube.com/watch?v=kzzPg1RBbl0)
-
+* [Zelda sprite animation sheets to use as references](https://www.spriters-resource.com/game_boy_advance/thelegendofzeldatheminishcap/)
 
 ***
 ### Further Resources
