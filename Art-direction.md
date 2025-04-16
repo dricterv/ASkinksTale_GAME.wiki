@@ -18,7 +18,7 @@ All colours must reflect the overall fairytale aesthetic and be brighter (more e
 <img width="598" alt="Screenshot 2025-04-11 at 1 10 55 pm" src="https://github.com/user-attachments/assets/97ecb7ce-8fbb-4503-9690-1456db26488c" />
 
 * There will be no black lineart, using only darker colours already used in the character/environmental sprite's design.
-* If any character takes damage they must flash this shade of red![image](https://github.com/user-attachments/assets/43daa8a8-1762-419c-bc45-71da495bc438), applied using 145% opacity on an overlay layer.
+* If any character takes damage they must flash this shade of red![image](https://github.com/user-attachments/assets/43daa8a8-1762-419c-bc45-71da495bc438), applied using 145% opacity on an overlay layer. Except the skink 
 
 
 ***
