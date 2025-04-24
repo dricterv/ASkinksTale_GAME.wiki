@@ -14,7 +14,7 @@
 * When attempting to block an enemy's attack, there was an issue where Unity would ignore certain tags associated with the player. To fix this, I simply did blah blah etc etc
 
 ## Unity Checklist
-### Pixel-Art Assets:
+### Pixel-Art Assets
 * Tilemaps
 * Placeholder attack and block animations
 * Chests and loot
