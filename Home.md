@@ -1,4 +1,4 @@
-# Welcome to the A Skink's Tale Game wiki! # 
+# Welcome to the A Skink's Tale Game Wiki! # 
 ## Basic Links! ## 
 [Design Page](https://github.com/dricterv/ASkinksTale_GAME/wiki/Design)
 
