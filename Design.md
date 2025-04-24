@@ -23,10 +23,10 @@ Middle-aged adults are our target audience, as we want to capture the nostalgia 
 ### First Semester
 The first semester's main goal was to get the core content functional and implemented (i.e., attacks, dodging, taking damage and doing damage) and the needed pixel art and pixel animations. We want the game's main area to be functional, including the first dungeon and the dungeon entrance; anything beyond such was a post-game slice addition.
 
-**Animations: **
+**Animations:**
 * Main Character (Skink): UPDLR Walk,  UDLR Dodge, UDLR Attack, and UDLR Block. 
 * Enemies (Robots, Termites and Boss): UDLR Walk,  UDLR Dodge, UDLR Attack and necessary attack remnant sprites (i.e. pesticide puddles)
 
-**Tilemap and Loot: **
+**Tilemap and Loot:**
 * Grassland and dirt walls as the main flooring
 * Chest and Esky lootable variations, including a form of currency (silver 5 cent coins.)
