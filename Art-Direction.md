@@ -4,13 +4,13 @@
 
 ***
 ### Overall Art Direction/Pillars
-Must look like Zelda minishcap game (2d pixel art in top down perspective that reflects the RPG action fantasy), Will be created using Aesprite as our primary art application for easier export into unity (our game engine of choice).
+Must look like Zelda: The Minish Cap game (2d pixel art in top-down perspective that reflects the RPG action fantasy), will be created using Aseprite as our primary art application for easier export into Unity (our game engine of choice).
 > **resources:**
 * [Reference for pixel art style](https://www.youtube.com/watch?v=KEVJXqV7XMc)
 
 ***
 ### Colours
-All colours must reflect the overall fairytale aesthetic and be brighter (more exaggerated) than reality. Strong contrast between characters and the background is a must, keeping the backgrounds warmer-toned and the characters brighter and with at least one strongly contrasting (and vibrant) accent colour incorporated into character designs.
+All colours must reflect the fairytale aesthetic and be brighter (more exaggerated) than reality. Strong contrast between characters and the background is a must, keeping the backgrounds warmer-toned and the characters brighter and with at least one strongly contrasting (and vibrant) accent colour incorporated into character designs.
 * Colours must be primarily pulled from the A64 Aesprite colour palette
 <img width="132" alt="Screenshot 2025-04-11 at 1 09 50 pm" src="https://github.com/user-attachments/assets/afbd9c1e-bfed-4b06-ac29-4ce2175acd62" /> 
 
