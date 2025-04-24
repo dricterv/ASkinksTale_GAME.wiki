@@ -1,4 +1,4 @@
-# Wheat field lvl 1 Art Direction
+# A Skink's Tale: Art Direction - Wheat Field (Level 1) 
 
 ## Information, Guidelines, and Resources for A Skink's Tale 2D Pixel Art
 
