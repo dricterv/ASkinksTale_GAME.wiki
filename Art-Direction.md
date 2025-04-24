@@ -14,7 +14,7 @@ All colours must reflect the overall fairytale aesthetic and be brighter (more e
 * Colours must be primarily pulled from the A64 Aesprite colour palette
 <img width="132" alt="Screenshot 2025-04-11 at 1 09 50 pm" src="https://github.com/user-attachments/assets/afbd9c1e-bfed-4b06-ac29-4ce2175acd62" /> 
 
-. Artists may also pull from the AAP splendour 128 Aesprite colour palette for varierty, this should be limited as much as possible.
+* Artists may also pull from the AAP splendour 128 Aesprite colour palette for varierty, this should be limited as much as possible.
 <img width="598" alt="Screenshot 2025-04-11 at 1 10 55 pm" src="https://github.com/user-attachments/assets/97ecb7ce-8fbb-4503-9690-1456db26488c" />
 
 * There will be no black lineart, using only darker colours already used in the character/environmental sprite's design.
