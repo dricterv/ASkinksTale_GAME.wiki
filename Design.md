@@ -12,11 +12,11 @@ A Skink's Tale is a Western Australian fantasy, pixel-art game, following and pl
 The only remaining evidence that humans once occupied the land is what they've left behind, once mundane items to humans have become valuable to the critters of the new world, allowing a new way of life to surface. Explore the overworld's environments, battling plagued wildlife and mindless robots with the sole intention of degrading the world you know. Plunder your way through the dangerous dungeons, earning rewards and finding the missing pieces to the sealed entrance of the Factory. 
 
 _**Keypoints:**_
-_* Play as a Skink_
-_* Utilise your shield and spear to defeat enemies_
-_* Make your way through dungeons to bosses_
-_* Defeat the monstrous bosses to gain access to hidden pieces sealing away the Factory_
-_* With all pieces gathered, make your way into the Factory and stop the incessant robots once and for all_
+* _Play as a Skink_
+* _Utilise your shield and spear to defeat enemies_
+* _Make your way through dungeons to bosses_
+* _Defeat the monstrous bosses to gain access to hidden pieces sealing away the Factory_
+* _With all pieces gathered, make your way into the Factory and stop the incessant robots once and for all_
 
 ### Target Audience
 * Young Children ~ 10 years + 
