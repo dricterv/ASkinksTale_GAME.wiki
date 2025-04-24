@@ -1,9 +1,9 @@
 # Wheat field lvl 1 Art direction
 
-## information, guidelines, and resources for A Skinks Tale 2D pixel art
+## Information, Guidelines, and Resources for A Skink's Tale 2D Pixel Art
 
 ***
-### Overall Art Direction/pillars
+### Overall Art Direction/Pillars
 Must look like Zelda minishcap game (2d pixel art in top down perspective that reflects the RPG action fantasy), Will be created using Aesprite as our primary art application for easier export into unity (our game engine of choice).
 > **resources:**
 * [Reference for pixel art style](https://www.youtube.com/watch?v=KEVJXqV7XMc)
