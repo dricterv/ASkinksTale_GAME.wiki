@@ -17,8 +17,11 @@ All colours must reflect the overall fairytale aesthetic and be brighter (more e
 * Artists may also pull from the AAP splendour 128 Aesprite colour palette for varierty, this should be limited as much as possible.
 <img width="598" alt="Screenshot 2025-04-11 at 1 10 55 pm" src="https://github.com/user-attachments/assets/97ecb7ce-8fbb-4503-9690-1456db26488c" />
 
-* There will be no black lineart, using only darker colours already used in the character/environmental sprite's design.
-* If any character takes damage, they must flash this shade of red: ![image](https://github.com/user-attachments/assets/43daa8a8-1762-419c-bc45-71da495bc438), applied a 45% opacity on an overlay layer. Except the Skink as it makes the character look purple rather than red, instead the damage indication sprite for the skink is on a normal blending mode with a lowered opacity (with the same red.) 
+* There will be no black lineart, and only darker colours will be used in the character/environmental sprite's design.
+* If any character takes damage, they must flash this shade of red:
+![image](https://github.com/user-attachments/assets/43daa8a8-1762-419c-bc45-71da495bc438)
+
+Such is applied a 45% opacity on an overlay layer. Except for the skink, which makes the character look purple rather than red, the damage indication sprite for the skink is on a normal blending mode with a lowered opacity (with the same red). 
 
 
 ***
