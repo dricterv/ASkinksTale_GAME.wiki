@@ -27,6 +27,9 @@ Middle-aged adults are our target audience, as we want to capture the nostalgia 
 
 ## Project Scope
 ### First Semester
+> in-wiki resource
+> [Pixel Art Content](https://github.com/dricterv/ASkinksTale_GAME/wiki/Art-Direction#pixel-art-sizing-guide)
+
 The first semester's main goal was to get the core content functional and implemented (i.e., attacks, dodging, taking damage and doing damage) and the needed pixel art and pixel animations. We want the game's main area to be functional, including the first dungeon and the dungeon entrance; anything beyond such was a post-game slice addition.
 
 **Animations:**
