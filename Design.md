@@ -1,4 +1,4 @@
-# Design Scope
+# Design: A Skink's Tale
 
 ## Game Concept
 ### Feature Set
