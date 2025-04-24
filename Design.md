@@ -2,11 +2,21 @@
 
 ## Game Concept
 ### Feature Set
-Single-player, narrative-based, dungeon-crawler, isometric perspective, pixel-art. 
+Single-player, narrative-based, dungeon-crawler, isometric perspective, pixel-art, fantasy. 
 
-### Description
-A Skink's Tale is a Western Australian fantasy, pixel-art game, following and playing as the Blue Tongued Lizard main character, Skink. The only remaining evidence that humans once occupied the land is what they've left behind, once mundane items to humans have become valuable to the critters of the new world. 
-- Main objective: Defeat Bosses and gather resources to shut down the man-made factory.
+### Objective Description
+Play as a Skink, travelling across the Western Australian environment, defeating plagued wildlife and factory-made robots, defeating bosses, and gathering resources to access and shut down the man-made factory, the source of the robots plaguing Western Australia.
+
+### Game Description and Narrative
+A Skink's Tale is a Western Australian fantasy, pixel-art game, following and playing as the Blue Tongued Lizard main character, Skink.
+The only remaining evidence that humans once occupied the land is what they've left behind, once mundane items to humans have become valuable to the critters of the new world, allowing a new way of life to surface. Explore the overworld's environments, battling plagued wildlife and mindless robots with the sole intention of degrading the world you know. Plunder your way through the dangerous dungeons, earning rewards and finding the missing pieces to the sealed entrance of the Factory. 
+
+_**Keypoints:**_
+_* Play as a Skink_
+_* Utilise your shield and spear to defeat enemies_
+_* Make your way through dungeons to bosses_
+_* Defeat the monstrous bosses to gain access to hidden pieces sealing away the Factory_
+_* With all pieces gathered, make your way into the Factory and stop the incessant robots once and for all_
 
 ### Target Audience
 * Young Children ~ 10 years + 
@@ -14,10 +24,6 @@ A Skink's Tale is a Western Australian fantasy, pixel-art game, following and pl
 
 Young children may pick up A Skink's Tale due to the art style and easy-going game genre, making the game accessible to new gamers by introducing them to laid-back and rewarding gameplay. 
 Middle-aged adults are our target audience, as we want to capture the nostalgia of more dated Zelda games, following narratives reminiscent of how such games would play, and the art style of Zelda pixel art games. 
-
-### Game Flow
-.
-.
 
 ## Project Scope
 ### First Semester
