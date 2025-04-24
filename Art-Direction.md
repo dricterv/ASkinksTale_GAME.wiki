@@ -18,93 +18,93 @@ All colours must reflect the overall fairytale aesthetic and be brighter (more e
 <img width="598" alt="Screenshot 2025-04-11 at 1 10 55 pm" src="https://github.com/user-attachments/assets/97ecb7ce-8fbb-4503-9690-1456db26488c" />
 
 * There will be no black lineart, using only darker colours already used in the character/environmental sprite's design.
-* If any character takes damage they must flash this shade of red![image](https://github.com/user-attachments/assets/43daa8a8-1762-419c-bc45-71da495bc438), applied using 145% opacity on an overlay layer. Except the skink 
+* If any character takes damage, they must flash this shade of red![image](https://github.com/user-attachments/assets/43daa8a8-1762-419c-bc45-71da495bc438), applied using 145% opacity on an overlay layer. Except the skink 
 
 
 ***
-### pixel art sizing guide
+### Pixel Art Sizing Guide
 
 ***
 
 ### Character Design 
 All NPC animals included must be Dryandra insectivores showing signs of corruption represented through bright greens (three shades max)
-<img width="96" alt="Screenshot 2025-04-11 at 1 06 21 pm" src="https://github.com/user-attachments/assets/7713fc7d-2238-472f-8f95-772a96b51db1" /> Incorporated prominently in their designs (as they have eaten the pesticide riddled termites). There may be other corrupted natives as a stretch goal effected by other clear forms of human activity (not sure how we'd represent this tbd).
-* The termites must have the pesticide liquid visible and sloshing within them (they have see through bodies, the liquid is primarily stored in the abdomen)
+<img width="96" alt="Screenshot 2025-04-11 at 1 06 21 pm" src="https://github.com/user-attachments/assets/7713fc7d-2238-472f-8f95-772a96b51db1" /> Incorporated prominently in their designs (as they have eaten the pesticide-riddled termites). There may be other corrupted natives as a stretch goal affected by other clear forms of human activity (not sure how we'd represent this, tbd).
+* The termites must have the pesticide liquid visible and sloshing within them (they have see-through bodies, the liquid is primarily stored in the abdomen)
 
-> **Character refrences/moodboards:**
+> **Character References/ Mood-boards:**
 * 
 
 **Weapon Design:**
-All weapons and other props must be designed from repurposed human rubbish (ie bottle cap sheilds, matchbox backpacks, spork spears), or made 
-from plants the character could hypothetically have access to (ie gumnut hat, rope made from snakevine plant).Or they can be a mix of both. The human objects seen in game must be large in comparison to all characters as the game will be scaled from the skink's point of view (who is only skink sized (41P high).Comparatively, the bottle cap he uses as a sheild is still human sized, measuring 2/3 of the skink. All human weapons and props should show wear and age (rust, dust, cracks/damage ect) to reflect that we are in a post human world.
+All weapons and other props must be designed from repurposed human rubbish (ie bottle cap shields, matchbox backpacks, spork spears), or made 
+from plants the character could hypothetically have access to (ie gumnut hat, rope made from snakevine plant). Or they can be a mix of both. The human objects seen in game must be large in comparison to all characters as the game will be scaled from the skink's point of view (who is only skink sized (41P high). Comparatively, the bottle cap he uses as a shield is still human-sized, measuring 2/3 of the skink. All human weapons and props should show wear and age (rust, dust, cracks/damage, etc.) to reflect that we are in a post-human world.
 
->**weapon references:**
+>**Weapon References:**
 * 
 
 ***
 ### Environmental Design
-Environments must be clearly Western Australian, including only flora native to Dryandra. Plants drawn into the scene may be a fantastical hybrid of pre-existing Dryandra plants and have unrealistic colours to play into the fantasy. We must see evidence of past human activity incorporated into the environments ie old rubbish half buried, a tree growing out of an old tire ect. Where possible keep these human rubbish artifacts recognisably Australian.
+Environments must be Western Australian, including only flora native to Dryandra. Plants drawn into the scene may be a fantastical hybrid of pre-existing Dryandra plants and have unrealistic colours to play into the fantasy. We must see evidence of past human activity incorporated into the environments, ie old rubbish half buried, a tree growing out of an old tire, etc. Where possible, keep these human rubbish artifacts recognisably Australian.
 
-**Above world**
-The surface will be very warm toned, containing a sapling in the middle of the 'wheatfield'. One end will have the beginnings of a Dryandra forrest (though not explorable it's still there to see). It sends out small flowers and seedlings trying and failing to overpower the otherwise dusty and wheat crop the bots try to spray (the flowers will transition from nonexsistant to wilting and dying to thriving the further away from the wheat feild. Will be nice to have juxtaposition between the neat, narrow wheat rows and erratic but wild native growth.
+**Overworld**
+The surface will be very warm-toned, containing a sapling in the middle of the 'wheatfield'. One end will have the beginnings of a Dryandra forest (though not explorable, it's still there to see). It sends out small flowers and seedlings, trying and failing to overpower the otherwise dusty and wheat crop the bots try to spray (the flowers will transition from non-existent to wilting and dying to thriving the further away from the wheat field. Will be nice to have juxtaposition between the neat, narrow wheat rows and erratic but wild native growth.
 
-**Dungeon/underworld**
-Upon entry the dungeon will still contain some warmth (less green goop) as we have just entered by a defiantly healthy sapling, but further into the dungeon as we near the termite queen boss the green pesticides will and termite architecture will intensify, becoming harder to avoid. The Dungeon will change as the skink pushes forward, shifting from within a tangle of roots, to a busted up agricultural pipe filled with termite inspired architecture (see below for inspo here)
+**Dungeon/ Underworld**
+Upon entry, the dungeon will still contain some warmth (less green goop) as we have just entered by a defiantly healthy sapling, but further into the dungeon, as we near the termite queen boss, the green pesticides and termite architecture will intensify, becoming harder to avoid. The Dungeon will change as the skink pushes forward, shifting from within a tangle of roots, to a busted up agricultural pipe filled with termite inspired architecture (see below for inspiration here)
 
 > **Environmental Image References**
-* [onedrive folder of wheatbelt references curated by Megan](https://murdochuniversity-my.sharepoint.com/:f:/r/personal/34776927_student_murdoch_edu_au/Documents/wheatbelt%20reference%20images/Wheatbelt?csf=1&web=1&e=TF6BCm)
+* [Onedrive folder of Wheatbelt references curated by Megan](https://murdochuniversity-my.sharepoint.com/:f:/r/personal/34776927_student_murdoch_edu_au/Documents/wheatbelt%20reference%20images/Wheatbelt?csf=1&web=1&e=TF6BCm)
 * 
 
 > **Environmental Resources:**
-* [image database of WA native plants for inspo/refs](https://florabase.dbca.wa.gov.au/)
+* [Image Database of WA Native Plants for inspiration/ reference](https://florabase.dbca.wa.gov.au/)
 * [Pixel Art Class - Grassy Platform Tileset Tutorial](https://www.youtube.com/watch?v=jQZ12jmwx7w)
 
 ***
 
 ### Perspective Guide
-Must be top down 3/4 top down perspective (a type of _axonometric_ projection not isometric!). It's in between a side view and top down view, the exact perspective used in the minishcap Zelda game.
+Must be top-down 3/4 top-down perspective (a type of _axonometric_ projection, not isometric!). It's between a side view and a top-down view, the exact perspective used in the Minish Cap Zelda game.
 > **Perspective resources:**
 * [How to draw in 3/4 axonometric! (step by step tutorial and breakdown)](https://www.slynyrd.com/blog/2018/3/14/pixelblog-3-graphical-projections-1)
-* [breakdown/analysis of top down perspective in pixel art](https://www.youtube.com/watch?v=2JCG4fCmeHk)
-* [how to draw characters from a top down perspective](https://www.youtube.com/watch?v=45gueF62t1Q)
+* [Breakdown/ Analysis of top-down perspective in pixel art](https://www.youtube.com/watch?v=2JCG4fCmeHk)
+* [How to draw characters from a top-down perspective](https://www.youtube.com/watch?v=45gueF62t1Q)
 
 ***
 
 ### Animation Guide
-Should be at least 3 frames per action, we can add more post game slice.
-each action requires a spritesheet including 3 frames of the same action from the front, back and left and right side (animations should account for the 4 cardinal directions).
+Should be at least 3 frames per action, we can add more post-game slice.
+Each action requires a spritesheet including 3 frames of the same action from the front, back and left and right sides (animations should account for the 4 cardinal directions).
 
 **Animations required for the skink (playable character)**
-* dodge roll (9-10 frames)
-* movement run directions (Minimum 3 frames)
-* attack spork stab
-* defensive sheilding
-* pushing and pulling
-* death animation
+* Dodge roll (9-10 frames)
+* Movement run directions (Minimum 3 frames)
+* Attack spork stab
+* Defensive sheilding
+* Pushing and pulling
+* Death animation
 
-Enemy Animations required (non playable characters):
-**Termite drone-**
-* ranged attack pesticide spit ball (from launch in air)
-* attack Pesticide spitball on impact (sizzle and bubbling on impact before vaporising)
-* run movements
-* spitball reload and launch
+Enemy Animations Required (non-playable characters):
+**Termite Drone-**
+* Ranged attack pesticide spitball (from launch in air)
+* Attack Pesticide spitball on impact (sizzle and bubbling on impact before vaporising)
+* Run movements
+* Spitball reload and launch
 **Numbat-**
-* run movements
+* Run movements
 * Swiping pesticide covered claws (melee attack)
 
 **Bots**
-Deforrestation bot-
-* charging attack from left and right direction
-* walk from left and right
-* build up to charge/ resetting from last charge
+Deforestation bot-
+* Charging attack from left and right directions
+* Walk from left to right
+* Build up to charge/reset from the last charge
 Pesticide bot-
 * Up and Down movements
-* spray of pesticides from spout to ground, creating trails
-* pesticide trail remains for a period of time after being sprayed, sizzles and is absorbed into ground dispersing/disappearing.
+* Spray of pesticides from the spout to the ground, creating trails
+* Pesticide trail remains for some time after being sprayed, sizzles and is absorbed into the ground, dispersing/disappearing.
 
 > **animation resources**
-* [animating in Aesprite](https://www.youtube.com/watch?v=kzzPg1RBbl0)
-* [Zelda sprite animation sheets to use as references](https://www.spriters-resource.com/game_boy_advance/thelegendofzeldatheminishcap/)
+* [Animating in Aesprite](https://www.youtube.com/watch?v=kzzPg1RBbl0)
+* [Zelda Sprite Animation Sheets - References](https://www.spriters-resource.com/game_boy_advance/thelegendofzeldatheminishcap/)
 
 ***
 ### Further Resources
