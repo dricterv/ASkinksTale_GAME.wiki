@@ -1,0 +1,23 @@
+# Conventional Standards
+## Coding Standards
+* C# was used etc etc
+
+## Naming Standards
+* aimed to have no spaces in file naming, where spaces could be instead replaced with an underscore (i.e. 64x64_Dodge_Animation_Skink ) 
+
+# Issue Tracking and Bug Reports
+## Encountered Errors
+* When executing, blah blah error code blah blah surfaced due to blah blah being misspelt in code
+
+## Issues and Resolutions
+* When attempting to block an enemy's attack, there was an issue where Unity would ignore certain tags associated with the player. To fix this I simply did blah blah etc etc
+
+# Unity Checklist
+## Pixel-Art Assets:
+* Tilemaps
+* Placeholder attack and block animations
+* Chests and loot
+* UI, including health, inventory system and menu's. 
+
+## Functional Assets
+
