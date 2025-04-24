@@ -18,7 +18,12 @@
 * Tilemaps
 * Placeholder attack and block animations
 * Chests and loot
-* UI, including health, inventory system and menu's. 
+* Non-Diegetic UI including health, healing utility count, and life count.  
 
 ### Functional Assets
+* Title Menu
+* Options Menu
+* Pause Menu
+* Save/Load/Quit Menu
+* Tutorial Menu
 
