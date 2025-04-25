@@ -17,7 +17,7 @@ All colours must reflect the fairytale aesthetic and be brighter (more exaggerat
 * Artists may also pull from the AAP splendour 128 Aesprite colour palette for varierty, this should be limited as much as possible.
 <img width="598" alt="Screenshot 2025-04-11 at 1 10 55 pm" src="https://github.com/user-attachments/assets/97ecb7ce-8fbb-4503-9690-1456db26488c" />
 
-* There will be no black lineart, and only darker colours will be used in the character/environmental sprite's design.
+* There will be no black lineart; only darker colours will be used in the character/environmental sprite's design.
 * If any character takes damage, they must flash the following shade of red. Of which is applied a 45% opacity on an overlay layer. Except for the skink, which makes the character look purple rather than red, the damage indication sprite for the skink is on a normal blending mode with a lowered opacity (with the same red): 
 
 ![image](https://github.com/user-attachments/assets/43daa8a8-1762-419c-bc45-71da495bc438)
@@ -36,14 +36,17 @@ All NPC animals included must be Dryandra insectivores showing signs of corrupti
 * The termites must have the pesticide liquid visible and sloshing within them (they have see-through bodies, the liquid is primarily stored in the abdomen)
 
 > **Character References/ Mood-boards:**
-* ![](https://dev.azure.com/MU-MediaArts/24b38213-3eef-420f-8fdd-39215e292543/_apis/git/repositories/43410152-0284-4fa3-830b-a9c394bfe698/items?path=/Concept%20Art/Skink_Ref.PNG&versionDescriptor%5BversionOptions%5D=0&versionDescriptor%5BversionType%5D=0&versionDescriptor%5Bversion%5D=main&resolveLfs=true&%24format=octetStream&api-version=5.0)
+* ![image](https://github.com/user-attachments/assets/b30e76af-4917-4860-b8c0-4704bcc3e66e)
+* ![image](https://github.com/user-attachments/assets/c6cc11fa-0620-436d-98d7-f0b1c375d6ba)
+
 
 **Weapon Design:**
 All weapons and other props must be designed from repurposed human rubbish (ie bottle cap shields, matchbox backpacks, spork spears), or made 
 from plants the character could hypothetically have access to (ie gumnut hat, rope made from snakevine plant). Or they can be a mix of both. The human objects seen in the game must be large compared to all characters, as the game will be scaled from the skink's point of view (who is only skink-sized (41p high). Comparatively, the bottle cap he uses as a shield is still human-sized, measuring 2/3 of the skink. All human weapons and props should show wear and age (rust, dust, cracks/damage, etc.) to reflect that we are in a post-human world.
 
 >**Weapon References:**
-* 
+* ![image](https://github.com/user-attachments/assets/b18e4847-32f2-4a67-8c9d-9dcb02099f24)
+
 
 ***
 ### Environmental Design
@@ -56,7 +59,7 @@ The surface will be very warm-toned, containing a sapling in the middle of the '
 Upon entry, the dungeon will still contain some warmth (less green goop) as we have just entered by a defiantly healthy sapling, but further into the dungeon, as we near the termite queen boss, the green pesticides and termite architecture will intensify, becoming harder to avoid. The Dungeon will change as the skink pushes forward, shifting from within a tangle of roots, to a busted up agricultural pipe filled with termite inspired architecture (see below for inspiration here)
 
 > **Environmental Image References**
-* [Onedrive folder of Wheatbelt references curated by Megan](https://murdochuniversity-my.sharepoint.com/:f:/r/personal/34776927_student_murdoch_edu_au/Documents/wheatbelt%20reference%20images/Wheatbelt?csf=1&web=1&e=TF6BCm)
+* [OneDrive folder of Wheatbelt references curated by Megan](https://murdochuniversity-my.sharepoint.com/:f:/r/personal/34776927_student_murdoch_edu_au/Documents/wheatbelt%20reference%20images/Wheatbelt?csf=1&web=1&e=TF6BCm)
 * 
 
 > **Environmental Resources:**
