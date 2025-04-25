@@ -1,11 +1,17 @@
 # Design: A Skink's Tale
 
+***
+
 ## Game Concept
 ### Feature Set
 Single-player, narrative-based, dungeon-crawler, isometric perspective, pixel-art, fantasy. 
 
+***
+
 ### Objective Description
 Play as a Skink, travelling across the Western Australian environment, defeating plagued wildlife and factory-made robots, defeating bosses, and gathering resources to access and shut down the man-made factory, the source of the robots plaguing Western Australia.
+
+***
 
 ### Game Description and Narrative
 A Skink's Tale is a Western Australian fantasy, pixel-art game, following and playing as the Blue Tongued Lizard main character, Skink.
@@ -18,12 +24,16 @@ _**Keypoints:**_
 * _Defeat the monstrous bosses to gain access to hidden pieces sealing away the Factory_
 * _With all pieces gathered, make your way into the Factory and stop the incessant robots once and for all_
 
+***
+
 ### Target Audience
 * Young Children ~ 10 years + 
 * Middle-Aged Adults ~ 30years -
 
 Young children may pick up A Skink's Tale due to the art style and easy-going game genre, making the game accessible to new gamers by introducing them to laid-back and rewarding gameplay. 
 Middle-aged adults are our target audience, as we want to capture the nostalgia of more dated Zelda games, following narratives reminiscent of how such games would play, and the art style of Zelda pixel art games. 
+
+***
 
 ## Project Scope
 ### First Semester
@@ -56,3 +66,4 @@ The second half of our year is to finalise the pre-existing tilemaps for their r
 * Equipment SFX: Opening/ Closing inventory and chests, Shield/ Blocking, Attack/ Holster, and pick up item SFX
 * Music: Overworld/ Dungeon variations (i.e. cheerful vs eerie) and battle music - fantasy traditional-esque music style. 
 
+***
