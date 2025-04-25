@@ -36,11 +36,11 @@ All NPC animals included must be Dryandra insectivores showing signs of corrupti
 * The termites must have the pesticide liquid visible and sloshing within them (they have see-through bodies, the liquid is primarily stored in the abdomen)
 
 > **Character References/ Mood-boards:**
-* 
+* ![](https://dev.azure.com/MU-MediaArts/24b38213-3eef-420f-8fdd-39215e292543/_apis/git/repositories/43410152-0284-4fa3-830b-a9c394bfe698/items?path=/Concept%20Art/Skink_Ref.PNG&versionDescriptor%5BversionOptions%5D=0&versionDescriptor%5BversionType%5D=0&versionDescriptor%5Bversion%5D=main&resolveLfs=true&%24format=octetStream&api-version=5.0)
 
 **Weapon Design:**
 All weapons and other props must be designed from repurposed human rubbish (ie bottle cap shields, matchbox backpacks, spork spears), or made 
-from plants the character could hypothetically have access to (ie gumnut hat, rope made from snakevine plant). Or they can be a mix of both. The human objects seen in game must be large in comparison to all characters as the game will be scaled from the skink's point of view (who is only skink sized (41P high). Comparatively, the bottle cap he uses as a shield is still human-sized, measuring 2/3 of the skink. All human weapons and props should show wear and age (rust, dust, cracks/damage, etc.) to reflect that we are in a post-human world.
+from plants the character could hypothetically have access to (ie gumnut hat, rope made from snakevine plant). Or they can be a mix of both. The human objects seen in the game must be large compared to all characters, as the game will be scaled from the skink's point of view (who is only skink-sized (41p high). Comparatively, the bottle cap he uses as a shield is still human-sized, measuring 2/3 of the skink. All human weapons and props should show wear and age (rust, dust, cracks/damage, etc.) to reflect that we are in a post-human world.
 
 >**Weapon References:**
 * 
