@@ -83,7 +83,8 @@ Must be top-down 3/4 top-down perspective (a type of _axonometric_ projection, n
 Should be at least 3 frames per action, we can add more post-game slice.
 Each action requires a spritesheet including 3 frames of the same action from the front, back and left and right sides (animations should account for the 4 cardinal directions).
 
-**Animations required for the skink (playable character)**
+**Main Character Animations Required (playable character):**
+
 * Dodge roll (9-10 frames)
 * Movement run directions (Minimum 3 frames)
 * Attack spork stab
@@ -91,27 +92,29 @@ Each action requires a spritesheet including 3 frames of the same action from th
 * Pushing and pulling
 * Death animation
 
-Enemy Animations Required (non-playable characters):
+**Enemy Animations Required (non-playable characters):**
+
 **Termite Drone-**
 * Ranged attack pesticide spitball (from launch in air)
 * Attack Pesticide spitball on impact (sizzle and bubbling on impact before vaporising)
 * Run movements
 * Spitball reload and launch
+
 **Numbat-**
 * Run movements
 * Swiping pesticide covered claws (melee attack)
 
-**Bots**
-Deforestation bot-
+**Robots-**
+**Deforestation Robot-**
 * Charging attack from left and right directions
 * Walk from left to right
 * Build up to charge/reset from the last charge
-Pesticide bot-
+**Pesticide Robot-**
 * Up and Down movements
 * Spray of pesticides from the spout to the ground, creating trails
 * Pesticide trail remains for some time after being sprayed, sizzles and is absorbed into the ground, dispersing/disappearing.
 
-> **animation resources**
+> **Animation Resources**
 * [Animating in Aesprite](https://www.youtube.com/watch?v=kzzPg1RBbl0)
 * [Zelda Sprite Animation Sheets - References](https://www.spriters-resource.com/game_boy_advance/thelegendofzeldatheminishcap/)
 
