@@ -1,6 +1,6 @@
 # Programming: A Skink's Tale
 
-[To be filled out by Dom]
+> [ To be filled out by Dom ] (apologies for setting one up- feel free to delete/modify literally anything T^T )
 
 ***
 
