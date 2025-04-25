@@ -34,6 +34,9 @@ We wanted a sense of scale to be present for our Main Character and their enviro
 ![64x64_Robot2_Animation](https://github.com/user-attachments/assets/69914815-a039-473b-8610-35aad049133c)
 ![64x64_Robot_Animation](https://github.com/user-attachments/assets/217c826d-3151-4c8b-9946-029cef022036)
 
+> Numbat Size:
+[ To be filled out by Chip ]
+
 > Skink Size:
 
 ![64x64_Skink_Dodge](https://github.com/user-attachments/assets/fa81c0fa-e89e-4584-b188-bd9110d5f21a)
