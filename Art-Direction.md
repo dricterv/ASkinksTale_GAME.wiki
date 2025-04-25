@@ -94,25 +94,26 @@ Each action requires a spritesheet including 3 frames of the same action from th
 
 **Enemy Animations Required (non-playable characters):**
 
-**Termite Drone-**
+**Termite Drone**
 * Ranged attack pesticide spitball (from launch in air)
 * Attack Pesticide spitball on impact (sizzle and bubbling on impact before vaporising)
 * Run movements
 * Spitball reload and launch
 
-**Numbat-**
+**Numbat**
 * Run movements
-* Swiping pesticide covered claws (melee attack)
+* Swiping pesticide-covered claws (melee attack)
 
-**Robots-**
-**Deforestation Robot-**
+**Robots**
+**Deforestation Robot**
 * Charging attack from left and right directions
 * Walk from left to right
 * Build up to charge/reset from the last charge
-**Pesticide Robot-**
+
+**Pesticide Robot**
 * Up and Down movements
 * Spray of pesticides from the spout to the ground, creating trails
-* Pesticide trail remains for some time after being sprayed, sizzles and is absorbed into the ground, dispersing/disappearing.
+* Pesticide trail remains after being sprayed, sizzles and is absorbed into the ground, dispersing/disappearing.
 
 > **Animation Resources**
 * [Animating in Aesprite](https://www.youtube.com/watch?v=kzzPg1RBbl0)
