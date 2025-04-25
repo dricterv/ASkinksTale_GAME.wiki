@@ -33,15 +33,15 @@ Middle-aged adults are our target audience, as we want to capture the nostalgia 
 The first semester's main goal was to get the core content functional and implemented (i.e., attacks, dodging, taking damage and doing damage) and the needed pixel art and pixel animations. We want the game's main area to be functional, including the first dungeon and the dungeon entrance; anything beyond such was a post-game slice addition.
 
 **Animations:**
-* Main Character (Skink): UPDLR Walk,  UDLR Dodge, UDLR Attack, and UDLR Block. 
+* Main Character (Skink): UDLR Walk,  UDLR Dodge, UDLR Attack, and UDLR Block. 
 * Enemies (Robots, Termites and Boss): UDLR Walk,  UDLR Dodge, UDLR Attack and necessary attack remnant sprites (i.e. pesticide puddles)
 
 **Tilemap and Loot:**
 * Grassland and dirt walls are the main flooring
-* Chest and Esky lootable variations, including a form of currency (silver 5 cent coins.)
+* Chest and Esky lootable variations, including a form of currency (silver 5-cent coins).
 
 ### Second Semester
-The second half of our year is to finalise the pre-existing tilemaps for their respective sections (the overworld/entrance-way before the dungeon and the termite dungeon itself) and polish up any placeholder animations. If possible, we'd like to work on Audio for the game in semester two as well, including SFX and music. 
+The second half of our year is to finalise the pre-existing tilemaps for their respective sections (the overworld/entrance-way before the dungeon and the termite dungeon itself) and polish up any placeholder animations. We'd like to work on Audio for the game in semester two as well, including SFX and music. 
 
 **Animations:**
 * Main Character (Skink): Modified attack, dodge and walk cycles. 
@@ -52,7 +52,7 @@ The second half of our year is to finalise the pre-existing tilemaps for their r
 * Underground Improvement: Modifying the pre-existing tilemap to better accommodate the underground dungeon location (i.e. more darkness, inclusion of tree-roots as foreground material, etc)
 
 **Audio:**
-* Character SFX: Includes talking SFX for NPC's
-* Equipment SFX: Opening/ Closing inventory, Shield/ Blocking and Attack/ Holster SFX
+* Character SFX: Includes talking SFX for NPC
+* Equipment SFX: Opening/ Closing inventory and chests, Shield/ Blocking, Attack/ Holster, and pick up item SFX
 * Music: Overworld/ Dungeon variations (i.e. cheerful vs eerie) and battle music - fantasy traditional-esque music style. 
 
