@@ -36,8 +36,8 @@ All NPC animals included must be Dryandra insectivores showing signs of corrupti
 * The termites must have the pesticide liquid visible and sloshing within them (they have see-through bodies, the liquid is primarily stored in the abdomen)
 
 > **Character References/ Mood-boards:**
-* ![image](https://github.com/user-attachments/assets/b30e76af-4917-4860-b8c0-4704bcc3e66e)
-* ![image](https://github.com/user-attachments/assets/c6cc11fa-0620-436d-98d7-f0b1c375d6ba)
+![image](https://github.com/user-attachments/assets/b30e76af-4917-4860-b8c0-4704bcc3e66e)
+![image](https://github.com/user-attachments/assets/c6cc11fa-0620-436d-98d7-f0b1c375d6ba)
 
 
 **Weapon Design:**
