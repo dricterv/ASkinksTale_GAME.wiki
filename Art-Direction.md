@@ -27,6 +27,21 @@ All colours must reflect the fairytale aesthetic and be brighter (more exaggerat
 
 ***
 ### Pixel Art Sizing Guide
+We wanted a sense of scale to be present for our Main Character and their environment, making the enemies take up more space on a 64 x 64 Aseperite canvas compared to the Skink, who takes up less space. We also wanted the chest loot items (a 5-cent coin) to have some form of size accuracy to a real-sized Skink, thus making the coin larger too. 
+
+> Robot Sizes:
+
+![64x64_Robot2_Animation](https://github.com/user-attachments/assets/69914815-a039-473b-8610-35aad049133c)
+![64x64_Robot_Animation](https://github.com/user-attachments/assets/217c826d-3151-4c8b-9946-029cef022036)
+
+> Skink Size:
+
+![64x64_Skink_Dodge](https://github.com/user-attachments/assets/fa81c0fa-e89e-4584-b188-bd9110d5f21a)
+
+> Chest and Loot Sizes:
+
+![64x64_Chest](https://github.com/user-attachments/assets/7d4819b8-54a1-42e5-a708-22e61b9ec935)
+![64x64_Coin](https://github.com/user-attachments/assets/74dbe835-d867-4936-a059-82d23f14c687)
 
 ***
 
