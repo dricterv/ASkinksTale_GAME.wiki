@@ -35,6 +35,17 @@ Middle-aged adults are our target audience, as we want to capture the nostalgia 
 
 ***
 
+## Pillars
+### Game Perspective
+We wanted our game to closely resemble Zelda The Minish Cap for aesthetic and nostalgia purposes.
+
+We looked at other games with a similar perspective for reference such as:
+> [Stardew Valley](https://www.pixelatedplaygrounds.com/sidequests/game-design-perspective-stardew-valley)
+
+> [Arco](https://www.pixelatedplaygrounds.com/bookclub/arco)
+
+***
+
 ## Project Scope
 ### First Semester
 > in-wiki resource
