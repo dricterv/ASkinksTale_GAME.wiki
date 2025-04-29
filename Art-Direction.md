@@ -146,9 +146,7 @@ Each action requires a spritesheet including 3 frames of the same action from th
 * Spray of pesticides from the spout to the ground, creating trails
 * Pesticide trail remains after being sprayed, sizzles and is absorbed into the ground, dispersing/disappearing.
 
-> ![64x64_Robot_Animation](https://github.com/user-attachments/assets/217c826d-3151-4c8b-9946-029cef022036)
-
-> ![Gloop_Animation](https://github.com/user-attachments/assets/e97b8a76-a7a5-48e2-a686-05caee5c8c6c)
+> ![64x64_Robot_Animation](https://github.com/user-attachments/assets/217c826d-3151-4c8b-9946-029cef022036) ![Gloop_Animation](https://github.com/user-attachments/assets/e97b8a76-a7a5-48e2-a686-05caee5c8c6c)
 
 
 **Miscellaneous Animations:**
@@ -158,9 +156,7 @@ Each action requires a spritesheet including 3 frames of the same action from th
 * Chest/ Esky needed a minimum of 6 frames for the open and close to be relatively smooth
 * Loot/ Coins required 5 frames for the turnaround to be believable
 
-> ![64x64_Chest](https://github.com/user-attachments/assets/7d4819b8-54a1-42e5-a708-22e61b9ec935)
-
-> ![64x64_Coin](https://github.com/user-attachments/assets/74dbe835-d867-4936-a059-82d23f14c687)
+> ![64x64_Chest](https://github.com/user-attachments/assets/7d4819b8-54a1-42e5-a708-22e61b9ec935) ![64x64_Coin](https://github.com/user-attachments/assets/74dbe835-d867-4936-a059-82d23f14c687)
 
 
 **Animation Resources**
