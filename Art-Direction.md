@@ -31,15 +31,10 @@ We wanted a sense of scale to be present for our Main Character and their enviro
 
 > Robot Sizes:
 
-
-
-
 > Numbat Size:
 [ To be filled out by Chip ]
 
 > Skink Size:
-
-![64x64_Skink_Dodge](https://github.com/user-attachments/assets/fa81c0fa-e89e-4584-b188-bd9110d5f21a)
 
 
 ***
@@ -99,12 +94,32 @@ Each action requires a spritesheet including 3 frames of the same action from th
 
 **Main Character Animations Required (playable character):**
 
-* Dodge roll (9-10 frames)
-* Movement run directions (Minimum 3 frames)
-* Attack spork stab
-* Defensive sheilding
-* Pushing and pulling
-* Death animation
+* Dodge roll UDLR (9-10 frames):
+
+> ![64x64_Skink_Dodge](https://github.com/user-attachments/assets/fa81c0fa-e89e-4584-b188-bd9110d5f21a) ![Skink_DodgeB](https://github.com/user-attachments/assets/28491640-e6dc-4da2-850a-a1b72f1edadd) ![Skink_DodgeL](https://github.com/user-attachments/assets/d0afa8e4-d30e-41a9-95d2-368ae87005b0) ![Skink_DodgeR](https://github.com/user-attachments/assets/5f139b30-96d3-4bf5-a520-cc705243b3fe)
+
+
+* Movement run directions UDLR (Minimum 3 frames):
+
+
+
+* Attack spork stab UDLR:
+
+> ![Skink_AttackF](https://github.com/user-attachments/assets/70f47df8-ec18-4185-97df-5b137b3844db) ![Skink_AttackB](https://github.com/user-attachments/assets/e72bb549-0273-40a4-8bbd-58d90afaa9e9) ![Skink_AttackL](https://github.com/user-attachments/assets/58b2eb4d-dbc3-4f0e-953e-b492c7c1bd44) ![Skink_AttackR](https://github.com/user-attachments/assets/e7442001-9410-45ce-98dc-ea724f2a4737)
+
+
+* Defensive shielding UDLR:
+
+> ![Skink_BlockF](https://github.com/user-attachments/assets/0fc5a03d-36a0-47d3-b5b3-f56670941a9f) ![Skink_BlockB](https://github.com/user-attachments/assets/4b032526-f349-4c1b-bd96-a6c406bb640f) ![Skink_BlockL](https://github.com/user-attachments/assets/7a4d7d6d-ea45-405b-8464-97b77dcf6f00) ![Skink_BlockR](https://github.com/user-attachments/assets/86f4c9ad-d592-415a-b1ac-acec6557dbba)
+
+
+* Pushing and pulling UDLR
+
+* Death animation:
+
+> ![Skink_Death_Animation](https://github.com/user-attachments/assets/2c0096a3-f23d-4bf2-8514-7cd4f82881e6)
+
+
 
 **Enemy Animations Required (non-playable characters):**
 
@@ -133,22 +148,25 @@ Each action requires a spritesheet including 3 frames of the same action from th
 
 > ![64x64_Robot_Animation](https://github.com/user-attachments/assets/217c826d-3151-4c8b-9946-029cef022036)
 
+> ![Gloop_Animation](https://github.com/user-attachments/assets/e97b8a76-a7a5-48e2-a686-05caee5c8c6c)
+
+
 **Miscellaneous Animations:**
 
-*Chests and Loot*
+**Chests and Loot**
 
 * Chest/ Esky needed a minimum of 6 frames for the open and close to be relatively smooth
 * Loot/ Coins required 5 frames for the turnaround to be believable
 
-> Chest/ Esky Animation:
-![64x64_Chest](https://github.com/user-attachments/assets/7d4819b8-54a1-42e5-a708-22e61b9ec935)
+> ![64x64_Chest](https://github.com/user-attachments/assets/7d4819b8-54a1-42e5-a708-22e61b9ec935)
 
-> Loot/ Coin Animation: 
-![64x64_Coin](https://github.com/user-attachments/assets/74dbe835-d867-4936-a059-82d23f14c687)
+> ![64x64_Coin](https://github.com/user-attachments/assets/74dbe835-d867-4936-a059-82d23f14c687)
 
-> **Animation Resources**
-* [Animating in Aesprite](https://www.youtube.com/watch?v=kzzPg1RBbl0)
-* [Zelda Sprite Animation Sheets - References](https://www.spriters-resource.com/game_boy_advance/thelegendofzeldatheminishcap/)
+
+**Animation Resources**
+> [Animating in Aesprite](https://www.youtube.com/watch?v=kzzPg1RBbl0)
+
+> [Zelda Sprite Animation Sheets - References](https://www.spriters-resource.com/game_boy_advance/thelegendofzeldatheminishcap/)
 
 ***
 ### Further Resources
