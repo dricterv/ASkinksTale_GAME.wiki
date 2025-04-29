@@ -41,6 +41,7 @@ We wanted our game to closely resemble Zelda: The Minish Cap for aesthetic and n
 We looked at other games with a similar perspective for reference to get a better idea of what we were after, such as:
 
 > [Stardew Valley](https://www.pixelatedplaygrounds.com/sidequests/game-design-perspective-stardew-valley)
+
 > [Arco](https://www.pixelatedplaygrounds.com/bookclub/arco)
 
 Our primary reference, of course, was [Zelda: The Minish Cap](https://www.zeldadungeon.net/wiki/Gallery:The_Minish_Cap) itself. Our game perspective differs slightly from Acro and Stardew Valley, as we specifically made an axonometric perspective for A Skink's Tale. To sell this perspective, we had to make the tops of our characters' heads mostly visible, which was pushed further by the tilemaps we created.
