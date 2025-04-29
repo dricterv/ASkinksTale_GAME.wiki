@@ -47,6 +47,21 @@ We looked at other games with a similar perspective for reference to get a bette
 Our primary reference, of course, was [Zelda: The Minish Cap](https://www.zeldadungeon.net/wiki/Gallery:The_Minish_Cap) itself. Our game perspective differs slightly from Acro and Stardew Valley, as we specifically made an axonometric perspective for A Skink's Tale. To sell this perspective, we had to make the tops of our characters' heads mostly visible, which was pushed further by the tilemaps we created.
 > see the [Art Direction](https://github.com/dricterv/ASkinksTale_GAME/wiki/Art-Direction#perspective-guide) page for examples 
 
+### Artstyle
+For the 2D assets, we wanted to create pixel art- we have no 3D assets for our game. 
+
+This choice was for simplicities sake alongside retro game nostalgia for our target audience.
+
+> see the [Pixel Sizing Guide]() for examples
+
+### Game Progression
+For A Skinks Tale we wanted the game progression to be combat oriented and tool-based. 
+Meaning to progress the narrative of our game, you need to defeat bosses and solve puzzles.
+
+This includes pushing and pulling objects onto pressure plates to access blockaded areas. 
+
+> see the [Programming]() page for examples
+
 ***
 
 ## Project Scope
