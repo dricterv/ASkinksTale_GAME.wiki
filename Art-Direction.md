@@ -31,8 +31,8 @@ We wanted a sense of scale to be present for our Main Character and their enviro
 
 > Robot Sizes:
 
-![64x64_Robot2_Animation](https://github.com/user-attachments/assets/69914815-a039-473b-8610-35aad049133c)
-![64x64_Robot_Animation](https://github.com/user-attachments/assets/217c826d-3151-4c8b-9946-029cef022036)
+
+
 
 > Numbat Size:
 [ To be filled out by Chip ]
@@ -41,10 +41,6 @@ We wanted a sense of scale to be present for our Main Character and their enviro
 
 ![64x64_Skink_Dodge](https://github.com/user-attachments/assets/fa81c0fa-e89e-4584-b188-bd9110d5f21a)
 
-> Chest and Loot Sizes:
-
-![64x64_Chest](https://github.com/user-attachments/assets/7d4819b8-54a1-42e5-a708-22e61b9ec935)
-![64x64_Coin](https://github.com/user-attachments/assets/74dbe835-d867-4936-a059-82d23f14c687)
 
 ***
 
@@ -128,10 +124,27 @@ Each action requires a spritesheet including 3 frames of the same action from th
 * Walk from left to right
 * Build up to charge/reset from the last charge
 
+> ![64x64_Robot2_Animation](https://github.com/user-attachments/assets/69914815-a039-473b-8610-35aad049133c)
+
 **Pesticide Robot**
 * Up and Down movements
 * Spray of pesticides from the spout to the ground, creating trails
 * Pesticide trail remains after being sprayed, sizzles and is absorbed into the ground, dispersing/disappearing.
+
+> ![64x64_Robot_Animation](https://github.com/user-attachments/assets/217c826d-3151-4c8b-9946-029cef022036)
+
+**Miscellaneous Animations:**
+
+*Chests and Loot*
+
+* Chest/ Esky needed a minimum of 6 frames for the open and close to be relatively smooth
+* Loot/ Coins required 5 frames for the turnaround to be believable
+
+> Chest/ Esky Animation:
+![64x64_Chest](https://github.com/user-attachments/assets/7d4819b8-54a1-42e5-a708-22e61b9ec935)
+
+> Loot/ Coin Animation: 
+![64x64_Coin](https://github.com/user-attachments/assets/74dbe835-d867-4936-a059-82d23f14c687)
 
 > **Animation Resources**
 * [Animating in Aesprite](https://www.youtube.com/watch?v=kzzPg1RBbl0)
