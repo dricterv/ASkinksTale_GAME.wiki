@@ -48,9 +48,12 @@ Our primary reference, of course, was [Zelda: The Minish Cap](https://www.zeldad
 > see the [Art Direction](https://github.com/dricterv/ASkinksTale_GAME/wiki/Art-Direction#perspective-guide) page for examples 
 
 ### Artstyle
-For the 2D assets, we wanted to create pixel art- we have no 3D assets for our game. 
+For the 2D assets, we wanted to create and animate pixel art, including tilemaps and sprites.
 
-This choice was for simplicities sake alongside retro game nostalgia for our target audience.
+The entire game features pixel art that our team has worked together to develop; having an art guide and shared vision to follow.
+Due to the entire game being in a 2D format we have no need for 3D assets. 
+
+This choice was for simplicities sake alongside the retro-game nostalgia we're aiming for.
 
 > see the [Pixel Sizing Guide]() for examples
 
