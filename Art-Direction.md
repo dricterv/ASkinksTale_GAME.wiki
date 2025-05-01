@@ -166,7 +166,8 @@ Each action requires a spritesheet including 3 frames of the same action from th
 >![cracked egg](https://github.com/user-attachments/assets/1ddfa2e4-ab41-4c7f-b602-edbccb4d6147)
 
 > ![larvae_R](https://github.com/user-attachments/assets/95e27e54-2084-43a0-a840-4d880857d191) ![larvae_L](https://github.com/user-attachments/assets/d309b17f-5dbc-4c2d-85e8-3b571f095729)
->
+> ![larvae](https://github.com/user-attachments/assets/fde506ab-6ab2-40ad-a886-4ae56b3dbb38)
+
 
 
 
@@ -179,7 +180,11 @@ Each action requires a spritesheet including 3 frames of the same action from th
 
 * Attack - Slash
 
-> 
+> ![ queen slash-L](https://github.com/user-attachments/assets/c233e784-d35a-4cfb-a0f9-64f618fa59ee)
+> ![ queen slash-R](https://github.com/user-attachments/assets/c758f447-cd6a-4b52-9597-f6e94d62be56)
+> ![ queen slash-D](https://github.com/user-attachments/assets/22c80a65-7de8-4b6e-bd0b-d96a3f4bb4ff)
+
+
 
 
 
