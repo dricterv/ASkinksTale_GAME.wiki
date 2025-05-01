@@ -26,16 +26,25 @@ All colours must reflect the fairytale aesthetic and be brighter (more exaggerat
 
 
 ***
-### Pixel Art Sizing Guide
-We wanted a sense of scale to be present for our Main Character and their environment, making the enemies take up more space on a 64 x 64 Aseperite canvas compared to the Skink, who takes up less space. We also wanted the chest loot items (a 5-cent coin) to have some form of size accuracy to a real-sized Skink, thus making the coin larger too. 
+### Pixel Art Guide
+**Sizing**:
+We wanted a sense of scale to be present for our Main Character and their environment, making the enemies take up more space on a 64 x 64 Aesprite canvas compared to the Skink, who takes up less space. We also wanted the chest loot items (a 5-cent coin) to have some form of size accuracy to a real-sized Skink, thus making the coin larger too. 
 
 > Robot Sizes:
 
 > Numbat Size:
-[ To be filled out by Chip ]
-
+58x52 pixels in a 62x62 canvas
 > Skink Size:
 
+> Termite queen size:
+148x106 pixels in a 160x106 canvas
+
+> termite drone size:
+77x64 pixels in a 80x64 canvas
+
+> larvae size:
+egg= 19x30 Pixels in a 32x32 canvas
+Larvae= 32x32 in a 32x32 canvas
 
 ***
 
@@ -48,6 +57,18 @@ All NPC animals included must be Dryandra insectivores showing signs of corrupti
 
 ![image](https://github.com/user-attachments/assets/b30e76af-4917-4860-b8c0-4704bcc3e66e)
 ![image](https://github.com/user-attachments/assets/c6cc11fa-0620-436d-98d7-f0b1c375d6ba)
+![Skink_inspo](https://github.com/user-attachments/assets/2c27407b-f7bc-4380-96be-30dd7da31688)
+![robots moodboard](https://github.com/user-attachments/assets/d127bee5-70f4-41b6-86e0-76b9650e0c2e)
+ ### Concept art
+![skink initial idea](https://github.com/user-attachments/assets/f62d350a-5a7c-4b25-8af8-b0fb65c47444)
+![Skinks_Concept](https://github.com/user-attachments/assets/c2579aba-eb0c-4bdd-8638-846398d06eda)
+![skink concepts](https://github.com/user-attachments/assets/ae711661-37da-426d-b61f-9861bde917f8)
+ Enemy NPC concepting:
+we initially played with the idea of enemies being invasive pests before settling on the long term effects of human activities (agricultural pollution) as the 'big bad' of the game.
+![cane toad NPC enemy ](https://github.com/user-attachments/assets/261151c2-3e1f-4edc-a81e-bc5fbd1568fd)
+![NPC concepting](https://github.com/user-attachments/assets/74462296-f9b4-4fd1-bcb4-4610d136d0ce)
+figuring the correct sizing and colur style for the PC skink!
+![skink concepting](https://github.com/user-attachments/assets/f1daa94b-3cc0-4788-99f9-307b971d2f0e)
 
 
 **Weapon Design:**
@@ -57,6 +78,7 @@ from plants the character could hypothetically have access to (ie gumnut hat, ro
 >**Weapon References:**
 
 ![image](https://github.com/user-attachments/assets/b18e4847-32f2-4a67-8c9d-9dcb02099f24)
+![Shield_Spear_Skinks](https://github.com/user-attachments/assets/b82a1360-6898-4837-bba0-7563536eceef)
 
 
 ***
@@ -129,22 +151,44 @@ Each action requires a spritesheet including 3 frames of the same action from th
 * Run movements
 * Spitball reload and launch
 
+> ![termite drone](https://github.com/user-attachments/assets/e4a50602-3be9-4609-8ecc-aad2fb4b50d1)
+> ![termite drone-export](https://github.com/user-attachments/assets/eaf249e3-e622-4077-9c22-d5cdb1d8df3e)
+
+
+
+
 **Termite Larvae**
 * LR Movement
 * Egg animation (coming out of the egg)
 * egg cracking on imapct
 
+>![egg](https://github.com/user-attachments/assets/b1fe21bd-d574-4337-b39f-eab6c2f18570)
+>![cracked egg](https://github.com/user-attachments/assets/1ddfa2e4-ab41-4c7f-b602-edbccb4d6147)
+
 > ![larvae_R](https://github.com/user-attachments/assets/95e27e54-2084-43a0-a840-4d880857d191) ![larvae_L](https://github.com/user-attachments/assets/d309b17f-5dbc-4c2d-85e8-3b571f095729)
+>
 
 
 
 **Termite Queen**
-* Attack - Slash
 * Attack - Throw larvae' egg
+
+> ![egg launch R](https://github.com/user-attachments/assets/713d4a82-cc32-4001-9075-1c0994e95be4)
+> ![egg launch D](https://github.com/user-attachments/assets/e79ee162-2a19-4eba-8dde-3021074f515a)
+> ![egg launch](https://github.com/user-attachments/assets/f89b7da4-c800-4e31-bb77-02873c9366aa)
+
+* Attack - Slash
+
+> 
+
+
 
 **Numbat**
 * Run movements
 * Swiping pesticide-covered claws (melee attack)
+
+> ![numba U-Dt](https://github.com/user-attachments/assets/4f7acb7d-3bfe-40b6-aa7d-c8bd4b032cc8)
+> ![numbat L-R](https://github.com/user-attachments/assets/e7504b92-c8de-4ef3-a146-4bb5a42fa262)
 
 **Robots**
 **Deforestation Robot**
