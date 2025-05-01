@@ -129,6 +129,18 @@ Each action requires a spritesheet including 3 frames of the same action from th
 * Run movements
 * Spitball reload and launch
 
+**Termite Larvae**
+* LR Movement
+* Egg animation (coming out of the egg)
+
+> ![larvae_R](https://github.com/user-attachments/assets/95e27e54-2084-43a0-a840-4d880857d191) ![larvae_L](https://github.com/user-attachments/assets/d309b17f-5dbc-4c2d-85e8-3b571f095729)
+
+
+
+**Termite Queen**
+* Attack - Slash
+* Attack - Throw larvae' egg
+
 **Numbat**
 * Run movements
 * Swiping pesticide-covered claws (melee attack)
@@ -139,14 +151,15 @@ Each action requires a spritesheet including 3 frames of the same action from th
 * Walk from left to right
 * Build up to charge/reset from the last charge
 
-> ![64x64_Robot2_Animation](https://github.com/user-attachments/assets/69914815-a039-473b-8610-35aad049133c)
+> ![DR_WalkL_Animation](https://github.com/user-attachments/assets/8662b183-6e72-4682-8a5c-e91a51b479b2) ![DR_WalkR_Animation](https://github.com/user-attachments/assets/5d8092ef-4d11-475f-aee4-175b759843aa) ![DR_AttackL_Animation](https://github.com/user-attachments/assets/ff5ce2e9-33db-41ed-b17d-7841cc370b78) ![DR_AttackR_Animation](https://github.com/user-attachments/assets/97e3ecf4-fcfe-418f-8583-ef24c13f4ac0)
+
 
 **Pesticide Robot**
-* Up and Down movements
+* UDLR movements
 * Spray of pesticides from the spout to the ground, creating trails
 * Pesticide trail remains after being sprayed, sizzles and is absorbed into the ground, dispersing/disappearing.
 
-> ![64x64_Robot_Animation](https://github.com/user-attachments/assets/217c826d-3151-4c8b-9946-029cef022036) ![Gloop_Animation](https://github.com/user-attachments/assets/e97b8a76-a7a5-48e2-a686-05caee5c8c6c)
+> ![64x64_Robot_Animation](https://github.com/user-attachments/assets/217c826d-3151-4c8b-9946-029cef022036) ![PR_WalkB_Animation](https://github.com/user-attachments/assets/9238db5a-2187-4492-9c6f-d6be7955068f) ![PR_WalkL_Animation](https://github.com/user-attachments/assets/ab9f1b79-16e8-47c8-9824-8c13fe098e4c) ![PR_WalkR_Animation](https://github.com/user-attachments/assets/f3670b56-de31-44ff-9920-740a7cc5ca9d) ![Gloop_Animation](https://github.com/user-attachments/assets/e97b8a76-a7a5-48e2-a686-05caee5c8c6c) 
 
 
 **Miscellaneous Animations:**
