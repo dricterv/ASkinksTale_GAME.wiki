@@ -132,6 +132,7 @@ Each action requires a spritesheet including 3 frames of the same action from th
 **Termite Larvae**
 * LR Movement
 * Egg animation (coming out of the egg)
+* egg cracking on imapct
 
 > ![larvae_R](https://github.com/user-attachments/assets/95e27e54-2084-43a0-a840-4d880857d191) ![larvae_L](https://github.com/user-attachments/assets/d309b17f-5dbc-4c2d-85e8-3b571f095729)
 
