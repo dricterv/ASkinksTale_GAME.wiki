@@ -59,15 +59,20 @@ All NPC animals included must be Dryandra insectivores showing signs of corrupti
 ![image](https://github.com/user-attachments/assets/c6cc11fa-0620-436d-98d7-f0b1c375d6ba)
 ![Skink_inspo](https://github.com/user-attachments/assets/2c27407b-f7bc-4380-96be-30dd7da31688)
 ![robots moodboard](https://github.com/user-attachments/assets/d127bee5-70f4-41b6-86e0-76b9650e0c2e)
- ### Concept art
+ 
+### Concept art
 ![skink initial idea](https://github.com/user-attachments/assets/f62d350a-5a7c-4b25-8af8-b0fb65c47444)
 ![Skinks_Concept](https://github.com/user-attachments/assets/c2579aba-eb0c-4bdd-8638-846398d06eda)
 ![skink concepts](https://github.com/user-attachments/assets/ae711661-37da-426d-b61f-9861bde917f8)
- Enemy NPC concepting:
+ 
+Enemy NPC concepting:
+
 we initially played with the idea of enemies being invasive pests before settling on the long term effects of human activities (agricultural pollution) as the 'big bad' of the game.
 ![cane toad NPC enemy ](https://github.com/user-attachments/assets/261151c2-3e1f-4edc-a81e-bc5fbd1568fd)
 ![NPC concepting](https://github.com/user-attachments/assets/74462296-f9b4-4fd1-bcb4-4610d136d0ce)
+
 figuring the correct sizing and colur style for the PC skink!
+
 ![skink concepting](https://github.com/user-attachments/assets/f1daa94b-3cc0-4788-99f9-307b971d2f0e)
 
 
