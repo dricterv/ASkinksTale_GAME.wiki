@@ -60,27 +60,36 @@ All NPC animals included must be Dryandra insectivores showing signs of corrupti
 ![Skink_inspo](https://github.com/user-attachments/assets/2c27407b-f7bc-4380-96be-30dd7da31688)
 ![robots moodboard](https://github.com/user-attachments/assets/d127bee5-70f4-41b6-86e0-76b9650e0c2e)
  
-### Concept art
+### Concept Art
+**Main Character Concepting:**
+
 ![skink initial idea](https://github.com/user-attachments/assets/f62d350a-5a7c-4b25-8af8-b0fb65c47444)
 ![Skinks_Concept](https://github.com/user-attachments/assets/c2579aba-eb0c-4bdd-8638-846398d06eda)
 ![skink concepts](https://github.com/user-attachments/assets/ae711661-37da-426d-b61f-9861bde917f8)
- 
-Enemy NPC concepting:
 
-we initially played with the idea of enemies being invasive pests before settling on the long term effects of human activities (agricultural pollution) as the 'big bad' of the game.
+Figuring out the correct sizing and colour style for the PC skink!
+
+![skink concepting](https://github.com/user-attachments/assets/f1daa94b-3cc0-4788-99f9-307b971d2f0e)
+ 
+**Enemy NPC Concepting:**
+
+We initially played with the idea of enemies being invasive pests before settling on the long-term effects of human activities (agricultural pollution) as the 'big bad' of the game.
+
 ![cane toad NPC enemy ](https://github.com/user-attachments/assets/261151c2-3e1f-4edc-a81e-bc5fbd1568fd)
 ![NPC concepting](https://github.com/user-attachments/assets/74462296-f9b4-4fd1-bcb4-4610d136d0ce)
 
-figuring the correct sizing and colur style for the PC skink!
+**General NPC Concepting:** 
 
-![skink concepting](https://github.com/user-attachments/assets/f1daa94b-3cc0-4788-99f9-307b971d2f0e)
+Some interactive NPC's we worked on, debating whether someone would give you a quest for the narrative etc. 
+
+![NPC_Concepting](https://github.com/user-attachments/assets/75758776-4f2b-4d2b-a719-3b134d2d3050)
 
 
 **Weapon Design:**
 All weapons and other props must be designed from repurposed human rubbish (ie bottle cap shields, matchbox backpacks, spork spears), or made 
 from plants the character could hypothetically have access to (ie gumnut hat, rope made from snakevine plant). Or they can be a mix of both. The human objects seen in the game must be large compared to all characters, as the game will be scaled from the skink's point of view (who is only skink-sized (41p high). Comparatively, the bottle cap he uses as a shield is still human-sized, measuring 2/3 of the skink. All human weapons and props should show wear and age (rust, dust, cracks/damage, etc.) to reflect that we are in a post-human world.
 
->**Weapon References:**
+> **Weapon References:**
 
 ![image](https://github.com/user-attachments/assets/b18e4847-32f2-4a67-8c9d-9dcb02099f24)
 ![Shield_Spear_Skinks](https://github.com/user-attachments/assets/b82a1360-6898-4837-bba0-7563536eceef)
@@ -121,28 +130,31 @@ Each action requires a spritesheet including 3 frames of the same action from th
 
 **Main Character Animations Required (playable character):**
 
-* Dodge roll UDLR (9-10 frames):
+* Dodge Roll UDLR (9-10 frames):
 
 > ![64x64_Skink_Dodge](https://github.com/user-attachments/assets/fa81c0fa-e89e-4584-b188-bd9110d5f21a) ![Skink_DodgeB](https://github.com/user-attachments/assets/28491640-e6dc-4da2-850a-a1b72f1edadd) ![Skink_DodgeL](https://github.com/user-attachments/assets/d0afa8e4-d30e-41a9-95d2-368ae87005b0) ![Skink_DodgeR](https://github.com/user-attachments/assets/5f139b30-96d3-4bf5-a520-cc705243b3fe)
 
 
-* Movement run directions UDLR (Minimum 3 frames):
+* Movement Run UDLR (Minimum 3 frames):
 
 
 
-* Attack spork stab UDLR:
+* Attack Spork Stab UDLR:
 
 > ![Skink_AttackF](https://github.com/user-attachments/assets/70f47df8-ec18-4185-97df-5b137b3844db) ![Skink_AttackB](https://github.com/user-attachments/assets/e72bb549-0273-40a4-8bbd-58d90afaa9e9) ![Skink_AttackL](https://github.com/user-attachments/assets/58b2eb4d-dbc3-4f0e-953e-b492c7c1bd44) ![Skink_AttackR](https://github.com/user-attachments/assets/e7442001-9410-45ce-98dc-ea724f2a4737)
 
 
-* Defensive shielding UDLR:
+* Defensive Shielding UDLR:
 
 > ![Skink_BlockF](https://github.com/user-attachments/assets/0fc5a03d-36a0-47d3-b5b3-f56670941a9f) ![Skink_BlockB](https://github.com/user-attachments/assets/4b032526-f349-4c1b-bd96-a6c406bb640f) ![Skink_BlockL](https://github.com/user-attachments/assets/7a4d7d6d-ea45-405b-8464-97b77dcf6f00) ![Skink_BlockR](https://github.com/user-attachments/assets/86f4c9ad-d592-415a-b1ac-acec6557dbba)
 
 
-* Pushing and pulling UDLR
+* Pushing and Pulling UDLR:
 
-* Death animation:
+> ![Skink_LPull](https://github.com/user-attachments/assets/cd4fd4ef-23a8-40a6-866a-d0276ab5922a) ![Skink_RPull](https://github.com/user-attachments/assets/ec550ed7-51c1-46bc-9ec4-bc121c9d19f5) ![Skink_LPushl](https://github.com/user-attachments/assets/6f682358-865c-4f5a-a4f8-06058a331123) ![Skink_RPushl](https://github.com/user-attachments/assets/7f55531c-3d37-4d31-a8ab-724d96092c1a)
+
+
+* Death Animation:
 
 > ![Skink_Death_Animation](https://github.com/user-attachments/assets/2c0096a3-f23d-4bf2-8514-7cd4f82881e6)
 
@@ -165,7 +177,7 @@ Each action requires a spritesheet including 3 frames of the same action from th
 **Termite Larvae**
 * LR Movement
 * Egg animation (coming out of the egg)
-* egg cracking on imapct
+* Egg cracking on impact
 
 >![egg](https://github.com/user-attachments/assets/b1fe21bd-d574-4337-b39f-eab6c2f18570)
 >![cracked egg](https://github.com/user-attachments/assets/1ddfa2e4-ab41-4c7f-b602-edbccb4d6147)
@@ -177,7 +189,7 @@ Each action requires a spritesheet including 3 frames of the same action from th
 
 
 **Termite Queen**
-* Attack - Throw larvae' egg
+* Attack - Throw Larvae' Egg
 
 > ![egg launch R](https://github.com/user-attachments/assets/713d4a82-cc32-4001-9075-1c0994e95be4)
 > ![egg launch D](https://github.com/user-attachments/assets/e79ee162-2a19-4eba-8dde-3021074f515a)
@@ -194,7 +206,7 @@ Each action requires a spritesheet including 3 frames of the same action from th
 
 
 **Numbat**
-* Run movements
+* Run Movements
 * Swiping pesticide-covered claws (melee attack)
 
 > ![numba U-Dt](https://github.com/user-attachments/assets/4f7acb7d-3bfe-40b6-aa7d-c8bd4b032cc8)
