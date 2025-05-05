@@ -26,6 +26,11 @@ _**Keypoints:**_
 
 ***
 
+### First 5-Minutes of Gameplay
+Within the first five minutes of gameplay, players will be able to ---- _[to be filled out]_
+
+***
+
 ### Target Audience
 * Young Children ~ 10 years + 
 * Middle-Aged Adults ~ 30years -
