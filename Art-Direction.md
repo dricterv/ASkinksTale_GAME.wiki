@@ -30,21 +30,25 @@ All colours must reflect the fairytale aesthetic and be brighter (more exaggerat
 **Sizing**:
 We wanted a sense of scale to be present for our Main Character and their environment, making the enemies take up more space on a 64 x 64 Aesprite canvas compared to the Skink, who takes up less space. We also wanted the chest loot items (a 5-cent coin) to have some form of size accuracy to a real-sized Skink, thus making the coin larger too. 
 
-> Robot Sizes:
+**Robot Sizes:**
+* Pesticide Robot = 55x48 in a 64x64 canvas
+* Deforestation Robot = 51x56 in a 64x64 canvas
 
-> Numbat Size:
-58x52 pixels in a 62x62 canvas
-> Skink Size:
+**Numbat Size:**
+* 58x52 pixels in a 62x62 canvas
 
-> Termite queen size:
-148x106 pixels in a 160x106 canvas
+**Skink Size:**
+* 34x34 in a 64x64 canvas
 
-> termite drone size:
-77x64 pixels in a 80x64 canvas
+**Termite Queen Size:**
+* 148x106 pixels in a 160x106 canvas
 
-> larvae size:
-egg= 19x30 Pixels in a 32x32 canvas
-Larvae= 32x32 in a 32x32 canvas
+**Termite Drone Size:**
+* 77x64 pixels in an 80x64 canvas
+
+**Larvae Size:**
+* Egg = 19x30 Pixels in a 32x32 canvas
+* Larvae = 32x32 in a 32x32 canvas
 
 ***
 
@@ -53,46 +57,46 @@ All NPC animals included must be Dryandra insectivores showing signs of corrupti
 <img width="96" alt="Screenshot 2025-04-11 at 1 06 21 pm" src="https://github.com/user-attachments/assets/7713fc7d-2238-472f-8f95-772a96b51db1" /> Incorporated prominently in their designs (as they have eaten the pesticide-riddled termites). There may be other corrupted natives as a stretch goal affected by other clear forms of human activity (not sure how we'd represent this, tbd).
 * The termites must have the pesticide liquid visible and sloshing within them (they have see-through bodies, the liquid is primarily stored in the abdomen)
 
-> **Character References/ Mood-boards:**
+**Character References/ Mood-boards:**
 
-![image](https://github.com/user-attachments/assets/b30e76af-4917-4860-b8c0-4704bcc3e66e)
-![image](https://github.com/user-attachments/assets/c6cc11fa-0620-436d-98d7-f0b1c375d6ba)
-![Skink_inspo](https://github.com/user-attachments/assets/2c27407b-f7bc-4380-96be-30dd7da31688)
-![robots moodboard](https://github.com/user-attachments/assets/d127bee5-70f4-41b6-86e0-76b9650e0c2e)
+> ![image](https://github.com/user-attachments/assets/b30e76af-4917-4860-b8c0-4704bcc3e66e)
+> ![image](https://github.com/user-attachments/assets/c6cc11fa-0620-436d-98d7-f0b1c375d6ba)
+> ![Skink_inspo](https://github.com/user-attachments/assets/2c27407b-f7bc-4380-96be-30dd7da31688)
+> ![robots moodboard](https://github.com/user-attachments/assets/d127bee5-70f4-41b6-86e0-76b9650e0c2e)
  
 ### Concept Art
 **Main Character Concepting:**
 
-![skink initial idea](https://github.com/user-attachments/assets/f62d350a-5a7c-4b25-8af8-b0fb65c47444)
-![Skinks_Concept](https://github.com/user-attachments/assets/c2579aba-eb0c-4bdd-8638-846398d06eda)
-![skink concepts](https://github.com/user-attachments/assets/ae711661-37da-426d-b61f-9861bde917f8)
+> ![skink initial idea](https://github.com/user-attachments/assets/f62d350a-5a7c-4b25-8af8-b0fb65c47444)
+> ![Skinks_Concept](https://github.com/user-attachments/assets/c2579aba-eb0c-4bdd-8638-846398d06eda)
+> ![skink concepts](https://github.com/user-attachments/assets/ae711661-37da-426d-b61f-9861bde917f8)
 
 Figuring out the correct sizing and colour style for the PC skink!
 
-![skink concepting](https://github.com/user-attachments/assets/f1daa94b-3cc0-4788-99f9-307b971d2f0e)
+> ![skink concepting](https://github.com/user-attachments/assets/f1daa94b-3cc0-4788-99f9-307b971d2f0e)
  
 **Enemy NPC Concepting:**
 
 We initially played with the idea of enemies being invasive pests before settling on the long-term effects of human activities (agricultural pollution) as the 'big bad' of the game.
 
-![cane toad NPC enemy ](https://github.com/user-attachments/assets/261151c2-3e1f-4edc-a81e-bc5fbd1568fd)
-![NPC concepting](https://github.com/user-attachments/assets/74462296-f9b4-4fd1-bcb4-4610d136d0ce)
+> ![cane toad NPC enemy ](https://github.com/user-attachments/assets/261151c2-3e1f-4edc-a81e-bc5fbd1568fd)
+> ![NPC concepting](https://github.com/user-attachments/assets/74462296-f9b4-4fd1-bcb4-4610d136d0ce)
 
 **General NPC Concepting:** 
 
 Some interactive NPC's we worked on, debating whether someone would give you a quest for the narrative etc. 
 
-![NPC_Concepting](https://github.com/user-attachments/assets/75758776-4f2b-4d2b-a719-3b134d2d3050)
+> ![NPC_Concepting](https://github.com/user-attachments/assets/75758776-4f2b-4d2b-a719-3b134d2d3050)
 
 
 **Weapon Design:**
 All weapons and other props must be designed from repurposed human rubbish (ie bottle cap shields, matchbox backpacks, spork spears), or made 
 from plants the character could hypothetically have access to (ie gumnut hat, rope made from snakevine plant). Or they can be a mix of both. The human objects seen in the game must be large compared to all characters, as the game will be scaled from the skink's point of view (who is only skink-sized (41p high). Comparatively, the bottle cap he uses as a shield is still human-sized, measuring 2/3 of the skink. All human weapons and props should show wear and age (rust, dust, cracks/damage, etc.) to reflect that we are in a post-human world.
 
-> **Weapon References:**
+**Weapon References:**
 
-![image](https://github.com/user-attachments/assets/b18e4847-32f2-4a67-8c9d-9dcb02099f24)
-![Shield_Spear_Skinks](https://github.com/user-attachments/assets/b82a1360-6898-4837-bba0-7563536eceef)
+> ![image](https://github.com/user-attachments/assets/b18e4847-32f2-4a67-8c9d-9dcb02099f24)
+> ![Shield_Spear_Skinks](https://github.com/user-attachments/assets/b82a1360-6898-4837-bba0-7563536eceef)
 
 
 ***
@@ -107,7 +111,6 @@ Upon entry, the dungeon will still contain some warmth (less green goop) as we h
 
 > **Environmental Image References**
 * [OneDrive folder of Wheatbelt references curated by Megan](https://murdochuniversity-my.sharepoint.com/:f:/r/personal/34776927_student_murdoch_edu_au/Documents/wheatbelt%20reference%20images/Wheatbelt?csf=1&web=1&e=TF6BCm)
-* 
 
 > **Environmental Resources:**
 * [Image Database of WA Native Plants for inspiration/ reference](https://florabase.dbca.wa.gov.au/)
@@ -151,7 +154,9 @@ Each action requires a spritesheet including 3 frames of the same action from th
 
 * Pushing and Pulling UDLR:
 
-> ![Skink_LPull](https://github.com/user-attachments/assets/cd4fd4ef-23a8-40a6-866a-d0276ab5922a) ![Skink_RPull](https://github.com/user-attachments/assets/ec550ed7-51c1-46bc-9ec4-bc121c9d19f5) ![Skink_LPushl](https://github.com/user-attachments/assets/6f682358-865c-4f5a-a4f8-06058a331123) ![Skink_RPushl](https://github.com/user-attachments/assets/7f55531c-3d37-4d31-a8ab-724d96092c1a)
+> ![Skink_FPush](https://github.com/user-attachments/assets/f41b61ac-8b17-41d5-8197-06df3a9ade9d) ![Skink_BPull](https://github.com/user-attachments/assets/d2488234-8f89-43bd-ac6c-cce0a0b76679) ![Skink_LPull](https://github.com/user-attachments/assets/6ba8b7e4-08bc-4a7b-b1ed-8b88a894e391) ![Skink_RPull](https://github.com/user-attachments/assets/b3583fc5-1c58-48dd-899f-f60118ec5034)
+
+> ![Skink_FPush](https://github.com/user-attachments/assets/0d226702-f3ab-4eec-af82-4c5375618db8) ![Skink_BPush](https://github.com/user-attachments/assets/5ad53063-9edc-4afc-bccc-e0fe870ceb81) ![Skink_LPushl](https://github.com/user-attachments/assets/b6615aa3-f4d7-448c-b75c-01f0e3aa0474) ![Skink_RPushl](https://github.com/user-attachments/assets/bdc96f06-4343-4534-bca0-4e855245a348)
 
 
 * Death Animation:
@@ -170,8 +175,6 @@ Each action requires a spritesheet including 3 frames of the same action from th
 
 > ![termite drone](https://github.com/user-attachments/assets/e4a50602-3be9-4609-8ecc-aad2fb4b50d1)
 > ![termite drone-export](https://github.com/user-attachments/assets/eaf249e3-e622-4077-9c22-d5cdb1d8df3e)
-
-
 
 
 **Termite Larvae**
