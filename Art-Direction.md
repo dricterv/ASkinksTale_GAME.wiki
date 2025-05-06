@@ -104,12 +104,20 @@ from plants the character could hypothetically have access to (ie gumnut hat, ro
 Environments must be Western Australian, including only flora native to Dryandra. Plants drawn into the scene may be a fantastical hybrid of pre-existing Dryandra plants and have unrealistic colours to play into the fantasy. We must see evidence of past human activity incorporated into the environments, ie old rubbish half buried, a tree growing out of an old tire, etc. Where possible, keep these human rubbish artifacts recognisably Australian.
 
 **Overworld**
+
 The surface will be very warm-toned, containing a sapling in the middle of the 'wheatfield'. One end will have the beginnings of a Dryandra forest (though not explorable, it's still there to see). It sends out small flowers and seedlings, trying and failing to overpower the otherwise dusty and wheat crop the bots try to spray (the flowers will transition from non-existent to wilting and dying to thriving the further away from the wheat field. Will be nice to have juxtaposition between the neat, narrow wheat rows and erratic but wild native growth.
 
 **Dungeon/ Underworld**
-Upon entry, the dungeon will still contain some warmth (less green goop) as we have just entered by a defiantly healthy sapling, but further into the dungeon, as we near the termite queen boss, the green pesticides and termite architecture will intensify, becoming harder to avoid. The Dungeon will change as the skink pushes forward, shifting from within a tangle of roots, to a busted up agricultural pipe filled with termite inspired architecture (see below for inspiration here)
 
-> **Environmental Image References**
+Upon entry, the dungeon will still contain some warmth (less green goop) as we have just entered by a defiantly healthy sapling, but further into the dungeon, as we near the termite queen boss, the green pesticides and termite architecture will intensify, becoming harder to avoid. The Dungeon will change as the skink pushes forward, shifting from within a tangle of roots, to a busted-up agricultural pipe filled with termite-inspired architecture (see below for inspiration here)
+
+**Tilemap**
+
+*Note: There is a lot of empty space on this tilemap as we intend to add more during our polishing stage. For now, the following art will suffice!* 
+> ![TileMap_WB_Main](https://github.com/user-attachments/assets/88842aef-c6fa-486a-8525-3a334064abd0)
+
+
+> **Environmental Image References:**
 * [OneDrive folder of Wheatbelt references curated by Megan](https://murdochuniversity-my.sharepoint.com/:f:/r/personal/34776927_student_murdoch_edu_au/Documents/wheatbelt%20reference%20images/Wheatbelt?csf=1&web=1&e=TF6BCm)
 
 > **Environmental Resources:**
