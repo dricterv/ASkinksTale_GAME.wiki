@@ -162,15 +162,14 @@ Each action requires a spritesheet including 3 frames of the same action from th
 
 * Pushing and Pulling UDLR:
 
-> ![Skink_FPush](https://github.com/user-attachments/assets/f41b61ac-8b17-41d5-8197-06df3a9ade9d) ![Skink_BPull](https://github.com/user-attachments/assets/d2488234-8f89-43bd-ac6c-cce0a0b76679) ![Skink_LPull](https://github.com/user-attachments/assets/6ba8b7e4-08bc-4a7b-b1ed-8b88a894e391) ![Skink_RPull](https://github.com/user-attachments/assets/b3583fc5-1c58-48dd-899f-f60118ec5034)
-
 > ![Skink_FPush](https://github.com/user-attachments/assets/0d226702-f3ab-4eec-af82-4c5375618db8) ![Skink_BPush](https://github.com/user-attachments/assets/5ad53063-9edc-4afc-bccc-e0fe870ceb81) ![Skink_LPushl](https://github.com/user-attachments/assets/b6615aa3-f4d7-448c-b75c-01f0e3aa0474) ![Skink_RPushl](https://github.com/user-attachments/assets/bdc96f06-4343-4534-bca0-4e855245a348)
+
+> ![Skink_FPull](https://github.com/user-attachments/assets/96a4a562-59c9-4082-9e34-9df578a1ee37) ![Skink_BPull](https://github.com/user-attachments/assets/d2488234-8f89-43bd-ac6c-cce0a0b76679) ![Skink_LPull](https://github.com/user-attachments/assets/6ba8b7e4-08bc-4a7b-b1ed-8b88a894e391) ![Skink_RPull](https://github.com/user-attachments/assets/b3583fc5-1c58-48dd-899f-f60118ec5034)
 
 
 * Death Animation:
 
 > ![Skink_Death_Animation](https://github.com/user-attachments/assets/2c0096a3-f23d-4bf2-8514-7cd4f82881e6)
-
 
 
 **Enemy Animations Required (non-playable characters):**
@@ -197,10 +196,8 @@ Each action requires a spritesheet including 3 frames of the same action from th
 > ![larvae](https://github.com/user-attachments/assets/fde506ab-6ab2-40ad-a886-4ae56b3dbb38)
 
 
-
-
 **Termite Queen**
-* Attack - Throw Larvae' Egg
+* Attack - Throw Larvae's Egg
 
 > ![egg launch R](https://github.com/user-attachments/assets/713d4a82-cc32-4001-9075-1c0994e95be4)
 > ![egg launch D](https://github.com/user-attachments/assets/e79ee162-2a19-4eba-8dde-3021074f515a)
@@ -213,15 +210,13 @@ Each action requires a spritesheet including 3 frames of the same action from th
 > ![ queen slash-D](https://github.com/user-attachments/assets/22c80a65-7de8-4b6e-bd0b-d96a3f4bb4ff)
 
 
-
-
-
 **Numbat**
 * Run Movements
 * Swiping pesticide-covered claws (melee attack)
 
 > ![numba U-Dt](https://github.com/user-attachments/assets/4f7acb7d-3bfe-40b6-aa7d-c8bd4b032cc8)
 > ![numbat L-R](https://github.com/user-attachments/assets/e7504b92-c8de-4ef3-a146-4bb5a42fa262)
+
 
 **Robots**
 **Deforestation Robot**
