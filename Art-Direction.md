@@ -148,7 +148,7 @@ Each action requires a spritesheet including 3 frames of the same action from th
 
 * Movement Run UDLR (Minimum 3 frames):
 
-
+> ![Skink_Run_AnimF](https://github.com/user-attachments/assets/0a058af8-1e33-4fcb-94eb-b34093a9c031) ![Skink_Run_AnimB](https://github.com/user-attachments/assets/d153aaba-d658-4560-8b84-e9468b7fb091) ![Skink_Run_AnimL](https://github.com/user-attachments/assets/fea88a08-09e4-4d9d-bf32-8635d6d40705) ![Skink_Run_AnimR](https://github.com/user-attachments/assets/7d3888b0-5a7d-46b7-9a6c-23ec2c628383)
 
 * Attack Spork Stab UDLR:
 
