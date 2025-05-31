@@ -40,10 +40,20 @@ The questionnaire drafting should be collaborative, so questions can be cross ch
 better communication generally of what is expected from each person or as a whole during testing, Including a uniform testing method across the team (everyone's testing method should be the same!)  
 ***
 
-# Producing post Mortem
+# Producer post Mortem
+### What went well:
+
+### What didn't go so well:
+
+### Future improvements:
 
 ***
 
 # Tech Lead Post Mortem
+### What went well:
+
+### What didn't go so well:
+
+### Future improvements:
 
 ***
