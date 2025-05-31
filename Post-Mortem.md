@@ -28,12 +28,16 @@ We got all the information we needed in the end, the results were consistent and
 ### What didn't go so well:
 We didn't have as many players as we could have (only 11). We should have opened it up to more people outside of testing day (ie family members and friends). We missed out on testing 1/2 of our target demographic as no one under 20 tested our game (despite it meaning to appeal to kids as well).
 
-Communication (though great across every other aspect) fell short in terms of testing. We didn't talk over our testing method or routines before the day apart from knowing there was a survey for players to fill. We didn't discuss the questions used in the survey to check if anything should be edited or added, as a result some questions resulted in some vague answers. As a result, each team member's testing methods were different. 
+Communication (though great across every other aspect) fell short in terms of testing. We didn't talk over our testing method or routines before the day apart from knowing there was a survey for players to fill. We didn't discuss the questions used in the survey to check if anything should be edited or added, as a result some questions resulted in some vague answers. Each team member's testing methods were different. 
 
 Though there was always someone stationed at our game to walk players through and take results, a scheduled routine would've allowed for each dev to have a go at more of other team's games, time spent at our game observing players was unevenly distributed.
 
 ### Improvements for future:
+We need a solidified schedule for each dev to be stationed at our game and take shifts, sharing responsibility of note taking more evenly and allowing each to go try other's projects more.
 
+The questionnaire drafting should be collaborative, so questions can be cross checked for efficiency and detail of answers to maximise quality of feedback from testers.
+
+better communication generally of what is expected from each person or as a whole during testing, Including a uniform testing method across the team (everyone's testing method should be the same!)  
 ***
 
 # Producing post Mortem
