@@ -17,11 +17,11 @@ One artist (me, I'll own it) was not as familiar with animation, and there are s
 ### Improvements for future:
 We need a stricter and more functional colour palette. We'll still use AAP SPLENDOUR but need to supplement it with more saturated colours. As of now our environment is quite dull as a result. This will also fix any further colour differences between artists from happening again.
 
-We should enforce a minimum of 4 frames per action animation for NPCS, as this is where some of the clunkiest animations were from and devote more time to fixing animations where possible. Distribution of animation was skewed due to skill difference between artists, It shouldn't have happened but twice I had taken on animations I knew i couldn't finish that week, resulting in Megan completing them despite having her own workload. This shouldn't have happened. To prevent this in future, perhaps tasks can be broken up into smaller, more manageable/realistic chunks.
+We should enforce a minimum of 4 frames per action animation for NPCS, as this is where some of the clunkiest animations were from and devote more time to fixing animations where possible. Distribution of animation was skewed due to skill difference between artists. It shouldn't have happened, but twice I had taken on animations I knew I couldn't finish that week, resulting in Megan completing them despite having her own workload. This shouldn't have happened. To prevent this in future, perhaps tasks can be broken up into smaller, more manageable/realistic chunks.
 
 ***
 
-# Testing Post Mortem
+# Testing Post Mortem (Collaborative)
 ### What went well:
 We got all the information we needed in the end, and the results were consistent and super clear in what needed fixing.
 
