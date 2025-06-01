@@ -1,47 +1,49 @@
-# Art post mortem
+# Art Post Mortem (Chip)
 ### What went well:
-I feel proud of the amount and quality we've done so far and genuinly look forward to continuing next semester! We had a consistent and unique visual (as stated by multiple players in feedback). Overall our style is cohesive, every element looks like it belongs in the same world despite being drawn by 2 artists. This comes down to strong communication and consistent feedback (not just between art devs but tech as well). Everyone was on the same page from the get go, despite clear inspiration and gameplay taken directly from Zelda Minishcap I think we made the stylisation our own.
+I feel proud of the amount and quality we've done so far and genuinely look forward to continuing next semester! We had a consistent and unique visual (as stated by multiple players in feedback). Overall, our style is cohesive, every element looks like it belongs in the same world despite being drawn by 2 artists. This comes down to strong communication and consistent feedback (not just between art devs but tech as well). Everyone was on the same page from the get-go, despite clear inspiration and gameplay taken directly from Zelda: The Minish Cap, I think we made the stylisation our own.
 
-The animations were especially a standout. The skinks ranged from 3 frames to 11 and the care and effort shows! (the skink has the best looking animations) Character designs are fun, cute and expressive.
+The animations were especially a standout. The skinks ranged from 3 frames to 11, and the care and effort show! (The skink has the best-looking animations.) Character designs are fun, cute and expressive.
 
-The work load was distributed fairly well, each artist completed 1-2 whole assets (if not more) per week, at game testing though 1/3 were placeholders, our vision was clear and near complete (if unpolished of course). There was never any confusion as to what was expected of us from week to week. Communication at weekly stand ups were strong and consistently set us up for success with clear goals to strive for. 
+The workload was distributed fairly well; each artist completed 1-2 whole assets (if not more) per week. At game testing, though 1/3 were placeholders, our vision was clear and near complete (if unpolished, of course). There was never any confusion as to what was expected of us from week to week. Communication at weekly stand-ups was strong and consistently set us up for success with clear goals to strive for. 
 
 
 ### What didn't go so well:
-Often the amount of work would be underestimated when it came to animating and what was estimated to be finished in one week would actually take 2 if not more.
+Often, the amount of work would be underestimated when it came to animating, and what was estimated to be finished in one week would actually take 2, if not more.
 
-Our colour palette was chosen without further consideration. We settled on a set palette (AAP SPLENDOUR) which turned out not as vibrant as we'd like, completely missing reds and yellows. In turn, artists began pulling necessarily colours as their own discretion resulting in colour discrepancies between sprites. Then we'd have to go back on previous work to fix up colouring to match the other artist's, with better palette organisation this wouldn't have happened.
+Our colour palette was chosen without further consideration. We settled on a set palette (AAP SPLENDOUR), which turned out not as vibrant as we'd like, completely missing reds and yellows. In turn, artists began pulling necessary colours as their own discretion, resulting in colour discrepancies between sprites. Then we'd have to go back on previous work to fix up colouring to match the other artist's, with better palette organisation, this wouldn't have happened.
 
-One artist (me I'll own it) was not as familiar with animation and there are some clear disparities in animation quality as a result, some animations have 10+ frames whilst others have 3 (some 'polished' animations do not look as good as others).
+One artist (me, I'll own it) was not as familiar with animation, and there are some clear disparities in animation quality as a result. Some animations have 10+ frames, whilst others have 3 (some 'polished' animations do not look as good as others).
 
 ### Improvements for future:
-We need a stricter and more functional colour palette. We'll still use AAP SPLENDOUR but need to supplement it with more saturated colours. As of now our environment is quite dull as a result. This will also fix any further colour colour differences between artists from happening again.
+We need a stricter and more functional colour palette. We'll still use AAP SPLENDOUR but need to supplement it with more saturated colours. As of now our environment is quite dull as a result. This will also fix any further colour differences between artists from happening again.
 
-We should enforce a minimum of 4 frames per action animation for NPCS, as this is where some of the clunkiest animations were from and devote more time to fixing animations where possible. Distribution of animation was skewed due to skill difference between artists, It shouldn't have happened but twice I had taken on animations I knew i couldn't finish that week, resulting in Megan completing them despite having her own workload. This shouldn't have happened. To prevent this in future perhaps tasks can be broken up into smaller more manageable/realistic chunks.
+We should enforce a minimum of 4 frames per action animation for NPCS, as this is where some of the clunkiest animations were from and devote more time to fixing animations where possible. Distribution of animation was skewed due to skill difference between artists, It shouldn't have happened but twice I had taken on animations I knew i couldn't finish that week, resulting in Megan completing them despite having her own workload. This shouldn't have happened. To prevent this in future, perhaps tasks can be broken up into smaller, more manageable/realistic chunks.
 
 ***
 
-# Testing post Mortem
+# Testing Post Mortem
 ### What went well:
-We got all the information we needed in the end, the results were consistent and super clear in what needed fixing.
+We got all the information we needed in the end, and the results were consistent and super clear in what needed fixing.
 
 ### What didn't go so well:
-We didn't have as many players as we could have (only 11). We should have opened it up to more people outside of testing day (ie family members and friends). We missed out on testing 1/2 of our target demographic as no one under 20 tested our game (despite it meaning to appeal to kids as well).
+We didn't have as many players as we could have (only 11). We should have opened it up to more people outside of testing day (ie family members and friends). We missed out on testing 1/2 of our target demographic, as no one under 20 tested our game (despite it meaning to appeal to kids as well).
 
-Communication (though great across every other aspect) fell short in terms of testing. We didn't talk over our testing method or routines before the day apart from knowing there was a survey for players to fill. We didn't discuss the questions used in the survey to check if anything should be edited or added, as a result some questions resulted in some vague answers. Each team member's testing methods were different. 
+Communication (though great across every other aspect) fell short in terms of testing. We didn't talk over our testing method or routines before the day apart from knowing there was a survey for players to fill. We didn't discuss the questions used in the survey to check if anything should be edited or added, as a result, some questions resulted in some vague answers. Each team member's testing methods were different. 
 
-Though there was always someone stationed at our game to walk players through and take results, a scheduled routine would've allowed for each dev to have a go at more of other team's games, time spent at our game observing players was unevenly distributed.
+Though there was always someone stationed at our game to walk players through and take results, a scheduled routine would've allowed for each dev to have a go at more of the other team's games; time spent at our game observing players was unevenly distributed.
 
 ### Improvements for future:
-We need a solidified schedule for each dev to be stationed at our game and take shifts, sharing responsibility of note taking more evenly and allowing each to go try other's projects more.
+We need a solidified schedule for each dev to be stationed at our game and take shifts, sharing responsibility of note-taking more evenly and allowing each to go try others' projects more.
 
-The questionnaire drafting should be collaborative, so questions can be cross checked for efficiency and detail of answers to maximise quality of feedback from testers.
+The questionnaire drafting should be collaborative, so questions can be cross-checked for efficiency and detail of answers to maximise the quality of feedback from testers.
 
-better communication generally of what is expected from each person or as a whole during testing, Including a uniform testing method across the team (everyone's testing method should be the same!)  
+better communication generally of what is expected from each person or as a whole during testing, including a uniform testing method across the team (everyone's testing method should be the same!)  
+
 ***
 
-# Producer post Mortem
+# Producer Post Mortem (Megan)
 ### What went well:
+
 
 ### What didn't go so well:
 
@@ -49,11 +51,11 @@ better communication generally of what is expected from each person or as a whol
 
 ***
 
-# Tech Lead Post Mortem
+# Tech Lead Post Mortem (Dom)
 ### What went well:
 
 ### What didn't go so well:
 
-### Future improvements:
+### Future Improvements:
 
 ***
