@@ -12,6 +12,8 @@ The introduction of the overworld saw opportunity for new characters to design! 
 
 This one word characterisation gives each NPC gameplay purpose. The quoll is a blacksmith, so you can upgrade your weapon by collecting a quill from the echidna. Each interaction bleeds into the next in a more rewarding way. This reflects for a stronger narrative too. Last semester saw the creation of pesticide corruption, this semester we fleshed it out. The corrupted numbat was no longer an inconsequential one-and-done but the echidna's partner. You have to collect poison pea flowers, give it to the bat to make a healing potion, and then cure the numbat, reuniting it with it's partner.
 
+Here is the concept art created for overworld NPC's this semester, including stalls/homes for each NPC.
+
 ### Tilemap additions
 The base work for the tilemap had been laid but this semester we really fleshed it out to make a believably 'living' world. We wanted the bushland to look expansive with a diverse range of plant sprites and avoid repeating sprites to a tiring degree. Each plant was carefully designed after a selected real plant endemic to the WA wheatbelt/Dryandra.
 
@@ -22,3 +24,13 @@ The poison pea flower was especillay considered. The 1080 bait program seeks to 
 ### Sizing guide
 AST takes place post apocalypse. To show this post human world, characters have scavenged human artefacts. We've had consistency issues with object's sizing compared to the animals. This results in a breaking of immersion as it's harder to build a picture of how big the animals are if a metal can looks big compared to the skink but trees look small. To promote consistency a size guide was created.
 <img width="941" height="371" alt="Screenshot 2025-10-21 at 1 22 30 pm" src="https://github.com/user-attachments/assets/80f95ce2-cab8-4038-a067-b11ec121a492" />
+
+### Updated Animations
+These are the polished animations (cleanup of pre-exsisting characters from last semester to replace placeholders)
+
+### New Animations
+These are the brand new animations created for the overworld.
+
+### Marketing Art
+This all the art created for PR purpose. We have cute stickers and badges with our mostly child audience (10-14y.o)and hand crafted lino prints for our older demographic.
+
